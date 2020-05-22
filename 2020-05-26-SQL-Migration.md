@@ -1,0 +1,1 @@
+Notes and resources for Partner Tech Talks SQL Migration presentation on May 26, 2020
