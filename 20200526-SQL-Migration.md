@@ -42,6 +42,10 @@ Notes and resources for Partner Tech Talks SQL Migration presentation on May 26,
 * [Azure SQL Blogs](https://techcommunity.microsoft.com/t5/azure-sql-database/bg-p/Azure-SQL-Database)
 * [SQL Migration Tutorial using DMS](https://docs.microsoft.com/en-us/azure/dms/tutorial-sql-server-to-managed-instance)
 
+For more information on Hyperscale:
+* [Hyperscale Service Tier](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-service-tier-hyperscale)
+* [Hyperscale Ignite Session](https://myignite.techcommunity.microsoft.com/sessions/81048)
+
 # Common Migration Tools
 * [SSMA - SQL Server Migration Assistant](https://docs.microsoft.com/en-us/sql/ssma/sql-server-migration-assistant?view=sql-server-ver15)
 * [DMA - Database Migration Assistant](https://docs.microsoft.com/en-us/sql/dma/dma-overview?view=sql-server-ver15)
