@@ -10,8 +10,10 @@ Notes and resources for Partner Tech Talks SQL Migration presentation on May 26,
 * Next Steps, Q&A
 
 # What we aren't covering
-* ETL/ELT tools like Azure Data Factory
-* Azure SQL DW (Synapse)
+* ETL/ELT tools like [Azure Data Factory](https://azure.microsoft.com/en-us/services/data-factory/)
+* [Azure SQL DW (Synapse)](https://azure.microsoft.com/en-us/services/synapse-analytics/)
+    * [Deciding Between Azure SQL Database and Synapse](https://www.jamesserra.com/archive/2016/08/azure-sql-database-vs-sql-data-warehouse/)
+    * [Blue Granite Blog: Is Azure SQL DW a Good fit?](https://www.blue-granite.com/blog/is-azure-sql-data-warehouse-a-good-fit-updated)
 
 # Main SQL Options
 * [What SQL option should I choose?](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-paas-vs-sql-server-iaas)
