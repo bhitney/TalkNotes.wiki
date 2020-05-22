@@ -46,5 +46,20 @@ Notes and resources for Partner Tech Talks SQL Migration presentation on May 26,
 * [DEA - Database Experimentation Assistant](https://docs.microsoft.com/en-us/sql/dea/database-experimentation-assistant-overview?view=sql-server-ver15)
 * [Data Access Migration Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-databasemigration.data-access-migration-toolkit)
 
+# Demo Notes/snippets
 
+* DMA SKU recommendation
+
+Run Script:
+```powershell
+ .\SkuRecommendationDataCollectionScript.ps1 
+-ComputerName localhost
+-OutputFilePath C:\dma\counters.csv 
+-CollectionTimeInSeconds 600 
+-DbConnectionString "Server=localhost;Initial Catalog=AdventureWorksLT2017;Integrated Security=SSPI;"
+```
+```powershell
+Analyze results:
+.\DmaCmd.exe /Action=SkuRecommendation /SkuRecommendationInputDataFilePath="c:\dma\counters.csv" /SkuRecommendationTsvOutputResultsFilePath="c:\dma\prices.tsv" /SkuRecommendationJsonOutputResultsFilePath="C:\dma\prices.json” /SkuRecommendationOutputResultsFilePath="C:\dma\prices.html" /SkuRecommendationPreventPriceRefresh=true
+```
 
