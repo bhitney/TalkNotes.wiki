@@ -24,6 +24,7 @@ Notes and resources for Partner Tech Talks SQL Migration presentation on May 26,
 
 # Additional Resources
 * [OCP Learning Plan for SQL Migration](https://github.com/bhitney/Learning-Plans/wiki/Database-Migration)
+* [CAF - Cloud Adoption Framework](http://aka.ms/adopt)
 * SQL Versions:
 
 |SQL Version|Compat Level|Software Version|Notable Changes|
