@@ -1,5 +1,7 @@
 Notes and resources for Partner Tech Talks SQL Migration presentation on May 26, 2020
 
+[Visit the Partner Tech Talks Page Here](http://aka.ms/azurepartnertechtalks)
+
 # Agenda
 * Planning and Considerations
 * Understanding the SQL Server options in Azure
