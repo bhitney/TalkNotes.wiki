@@ -46,6 +46,11 @@ Notes and resources for Partner Tech Talks SQL Migration presentation on May 26,
 * [DEA - Database Experimentation Assistant](https://docs.microsoft.com/en-us/sql/dea/database-experimentation-assistant-overview?view=sql-server-ver15)
 * [Data Access Migration Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-databasemigration.data-access-migration-toolkit)
 
+# Charts and graphs
+
+* As of May 26, 2020. Please reference current Azure documentation for up-to-date information:
+![BCDR options](https://github.com/bhitney/TalkNotes/blob/master/images/BCDR%20SQL%20Options.png)
+
 # Demo Notes/snippets
 
 * DMA SKU recommendation
