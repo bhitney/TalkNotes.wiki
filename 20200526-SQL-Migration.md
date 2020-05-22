@@ -63,3 +63,37 @@ Analyze results:
 .\DmaCmd.exe /Action=SkuRecommendation /SkuRecommendationInputDataFilePath="c:\dma\counters.csv" /SkuRecommendationTsvOutputResultsFilePath="c:\dma\prices.tsv" /SkuRecommendationJsonOutputResultsFilePath="C:\dma\prices.json” /SkuRecommendationOutputResultsFilePath="C:\dma\prices.html" /SkuRecommendationPreventPriceRefresh=true
 ```
 
+* Docker on Windows
+    * [Install Docker](https://docs.docker.com/install/)
+    * [Install PowerShell (likely already installed)](https://docs.microsoft.com/en-us/powershell/scripting/setup/installing-windows-powershell?view=powershell-6)
+    * [Optional: can use bash.  See this guide for more information](https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-2017)
+
+```powershell
+# Download latest image, run a new container, verify running
+docker pull mcr.microsoft.com/mssql/server:2019-CU3-ubuntu-18.04
+
+# Start a new container, verify running
+docker run -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=p@ssw0rd" `
+   -p 1433:1433 --name sql1 `
+   -d mcr.microsoft.com/mssql/server:2019-CU3-ubuntu-18.04
+   
+docker ps -a
+
+# Create a new folder to copy backups to
+docker exec -it sql1 mkdir /var/opt/mssql/backup
+
+# Copy file from local machine to container
+docker cp C:\backups\AdventureWorksLT2017.bak sql1:/var/opt/mssql/backup
+
+# Restore the container; use restore with FILELISTONLY if you need to inspect the files in backup
+docker exec -it sql1 /opt/mssql-tools/bin/sqlcmd `
+   -S localhost -U SA -P "[YourPassword]" `
+   -Q "RESTORE DATABASE AdventureWorksLT FROM DISK = '/var/opt/mssql/backup/AdventureWorksLT2017.bak' WITH MOVE 'AdventureWorksLT2012_Data' TO '/var/opt/mssql/data/AdventureWorksLT2012_Data.mdf', MOVE 'AdventureWorksLT2012_Log' TO '/var/opt/mssql/data/AdventureWorksLT2012_Log.ldf'"
+
+# Stop all containers:
+docker stop $(docker ps -aq)
+
+# Remove all containers:
+docker rm $(docker ps -aq)
+```
+
