@@ -1,1 +1,50 @@
 Notes and resources for Partner Tech Talks SQL Migration presentation on May 26, 2020
+
+# Agenda
+* Planning and Considerations
+* Understanding the SQL Server options in Azure
+* Demos & Tools
+* DR Planning
+* Next Steps, Q&A
+
+# What we aren't covering
+* ETL/ELT tools like Azure Data Factory
+* Azure SQL DW (Synapse)
+
+# Main SQL Options
+* [What SQL option should I choose?](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-paas-vs-sql-server-iaas)
+     * Comparison of the different options: Azure SQL Database, Azure SQL Managed Instance, Azure SQL VMs
+
+# Case Studies
+* [Azure VMs - TeamSystem](https://customers.microsoft.com/en-us/story/809018-teamsystem-partner-professional-services-sql-server-azure-virtual-machines)
+* [Azure SQL DB Elastic Pools - Paychex](https://customers.microsoft.com/en-us/story/paychex-azure-sql-database-us)
+* [Azure SQL Managed Instance - H&R Block](https://customers.microsoft.com/en-us/story/724156-hr-block-professional-services-azure-sql-server)
+
+# Additional Resources
+* [OCP Learning Plan for SQL Migration](https://github.com/bhitney/Learning-Plans/wiki/Database-Migration)
+* SQL Versions:
+
+|SQL Version|Compat Level|Software Version|Notable Changes|
+|-----------|------------|----------------|-------|
+|SQL Server 2019|150|15||
+|SQL Server 2017|140|14||
+|SQL Server 2016|130|13|New Query Plan and Execution features, Query Store|
+|SQL Server 2014|120|12|New Cardinality Estimator|
+|SQL Server 2012|110|11||
+|SQL Server 2008|100|10||
+
+     * Used to maintain functional compatibility (reserved words, query execution)
+     * Not a guarantee of query performance
+
+* [Azure SQL Blogs](https://techcommunity.microsoft.com/t5/azure-sql-database/bg-p/Azure-SQL-Database)
+* [SQL Migration Tutorial using DMS](https://docs.microsoft.com/en-us/azure/dms/tutorial-sql-server-to-managed-instance)
+
+# Common Migration Tools
+* [SSMA - SQL Server Migration Assistant](https://docs.microsoft.com/en-us/sql/ssma/sql-server-migration-assistant?view=sql-server-ver15)
+* [DMA - Database Migration Assistant](https://docs.microsoft.com/en-us/sql/dma/dma-overview?view=sql-server-ver15)
+* [DMS - Database Migration Service](https://azure.microsoft.com/en-us/services/database-migration/)
+* [DEA - Database Experimentation Assistant](https://docs.microsoft.com/en-us/sql/dea/database-experimentation-assistant-overview?view=sql-server-ver15)
+* [Data Access Migration Toolkit](https://marketplace.visualstudio.com/items?itemName=ms-databasemigration.data-access-migration-toolkit)
+
+
+
