@@ -100,6 +100,7 @@ docker exec -it sql1 mkdir /var/opt/mssql/backup
 docker cp C:\backups\AdventureWorksLT2017.bak sql1:/var/opt/mssql/backup
 
 # Restore the container; use restore with FILELISTONLY if you need to inspect the files in backup
+# Ex: RESTORE FILELISTONLY FROM DISK = 'C:\backups\AdventureWorksLT2017.bak' WITH FILE = 1
 docker exec -it sql1 /opt/mssql-tools/bin/sqlcmd `
    -S localhost -U SA -P "[YourPassword]" `
    -Q "RESTORE DATABASE AdventureWorksLT FROM DISK = '/var/opt/mssql/backup/AdventureWorksLT2017.bak' WITH MOVE 'AdventureWorksLT2012_Data' TO '/var/opt/mssql/data/AdventureWorksLT2012_Data.mdf', MOVE 'AdventureWorksLT2012_Log' TO '/var/opt/mssql/data/AdventureWorksLT2012_Log.ldf'"
