@@ -7,6 +7,7 @@ Download the AdventureWorksLT2017 database and script files below.  The zip arch
 
 Extract the files to a convenient location, such as c:\sql.  To get the environment up and running in Docker, use the following script (step through in PowerShell ISE):
 
+```powershell
 $SqlPass = "p@ssw0rd"
 
 docker pull mcr.microsoft.com/mssql/server:2017-latest
@@ -43,3 +44,4 @@ docker exec -it sql1 /opt/mssql-tools/bin/sqlcmd `
 # stop and cleanup resources
 docker stop sql1
 docker rm sql1
+```
