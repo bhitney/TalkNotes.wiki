@@ -3,7 +3,7 @@
 
 Download the AdventureWorksLT2017 database and script files below.  The zip archive contains the database backup, and the script files are used to create an additional database along with a few stored procedures that will simulate common compatibility issues:
 
-[https://github.com/bhitney/TalkNotes/blob/master/files/SQLTTT.zip](https://github.com/bhitney/TalkNotes/blob/master/files/SQLTTT.zip)
+[https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip](https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip)
 
 Extract the files to a convenient location, such as c:\sql.  To get the environment up and running in Docker, use the following script (step through in PowerShell ISE):
 
