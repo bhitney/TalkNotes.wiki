@@ -25,21 +25,21 @@ docker exec -it sql1 mkdir /var/opt/mssql/backup
 
 # copy backups and scripts to container
 docker cp C:\sql\AdventureWorksLT2017.bak sql1:/var/opt/mssql/backup
-docker cp C:\sql\sqlmigrationttt-db.sql sql1:/var/opt/mssql/backup
-docker cp C:\sql\sqlmigrationttt-mods.sql sql1:/var/opt/mssql/backup
+docker cp C:\sql\1-sqlmigrationttt-db.sql sql1:/var/opt/mssql/backup
+docker cp C:\sql\2-sqlmigrationttt-mods.sql sql1:/var/opt/mssql/backup
 
 # restore the databases
 docker exec -it sql1 /opt/mssql-tools/bin/sqlcmd `
    -S localhost -U SA -P $SqlPass `
-   -Q "RESTORE DATABASE AdventureWorksLT FROM DISK = '/var/opt/mssql/backup/AdventureWorksLT2017.bak' WITH MOVE 'AdventureWorksLT2012_Data' TO '/var/opt/mssql/data/AdventureWorksLT2012_Data.mdf', MOVE 'AdventureWorksLT2012_Log' TO '/var/opt/mssql/data/AdventureWorksLT2012_Log.ldf'"
+   -Q "RESTORE DATABASE AdventureWorksLT2017 FROM DISK = '/var/opt/mssql/backup/AdventureWorksLT2017.bak' WITH MOVE 'AdventureWorksLT2012_Data' TO '/var/opt/mssql/data/AdventureWorksLT2012_Data.mdf', MOVE 'AdventureWorksLT2012_Log' TO '/var/opt/mssql/data/AdventureWorksLT2012_Log.ldf'"
 
 docker exec -it sql1 /opt/mssql-tools/bin/sqlcmd `
    -S localhost -U SA -P $SqlPass `
-   -i "/var/opt/mssql/backup/sqlmigrationttt-db.sql"
+   -i "/var/opt/mssql/backup/1-sqlmigrationttt-db.sql"
 
 docker exec -it sql1 /opt/mssql-tools/bin/sqlcmd `
    -S localhost -U SA -P $SqlPass `
-   -i "/var/opt/mssql/backup/sqlmigrationttt-mods.sql"
+   -i "/var/opt/mssql/backup/2-sqlmigrationttt-mods.sql"
 
 # stop and cleanup resources
 docker stop sql1
