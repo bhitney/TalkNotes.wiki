@@ -18,7 +18,7 @@ Download the AdventureWorksLT2017 database and script files below and extract to
 
 [https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip](https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip)
 
-## Azure SQL Server
+## Use our SQL Server VM
 
 If you'd like to connect to our public SQL Server for this workshop, please use:
 
@@ -26,7 +26,7 @@ If you'd like to connect to our public SQL Server for this workshop, please use:
 * Username: ocpuser
 * Password: p@ssw0rd
 
-## Use Docker for Source
+## Use Docker locally with SQL Server
 
 Extract the files to a convenient location, such as c:\sql. To get the environment up and running in Docker, use the following script (step through in PowerShell ISE -- only run the last two commands, the stop and remove, when done). Note that this script configures the host port 1434 (NOT the standard 1433) for SQL Server, mapping it to 1433 on the container. This way, your container will not interfere with local 1433 if you have SQL already installed, and a common approach to hosting multiple SQL containers on a host machine is to use incrementing port numbers for each instance. To connect, your server connection string would look like "localhost,1434" to specify the port.
 
