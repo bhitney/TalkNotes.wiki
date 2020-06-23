@@ -1,11 +1,35 @@
 
-## Workshop / Hands-on
+# SQL TTT Workshop / Hands-on
 
-Download the AdventureWorksLT2017 database and script files below.  The zip archive contains the database backup, and the script files are used to create an additional database along with a few stored procedures that will simulate common compatibility issues:
+For the hands-on component of the SQL TTT workshop, we'll be using the following tutorial:
+
+[Migrate SQL Server to Azure SQL Database using DMS](https://docs.microsoft.com/en-us/azure/dms/tutorial-sql-server-to-azure-sql)
+
+There are several options for configuring a source database:
+* If you have SQL Server installed, you can install the source database using the files below
+* If you would like to use Docker, see the section below on configuring docker
+* For this workshop, we've got a SQL Server instance you may use
+
+If you use docker or your own SQL Server, bear in mind that DMS will require connectivity to your server instance. For home/lab use, this is usually done by opening a port on your router/firewall and you'd need to know your public IP address. In a more traditional enterprise environment, this is usually done through a VPN/VNET.
+
+## Source Files
+
+Download the AdventureWorksLT2017 database and script files below and extract to a convenient location such as c:\sql. The zip archive contains the database backup, and the script files are used to create an additional database along with a few stored procedures that will simulate common compatibility issues:
 
 [https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip](https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip)
 
-Extract the files to a convenient location, such as c:\sql.  To get the environment up and running in Docker, use the following script (step through in PowerShell ISE):
+## Azure SQL Server
+
+If you'd like to connect to our public SQL Server for this workshop, please use:
+Server: 40.84.211.44
+Username: ocpuser
+Password: p@ssw0rd
+
+## Use Docker for Source
+
+Extract the files to a convenient location, such as c:\sql. To get the environment up and running in Docker, use the following script (step through in PowerShell ISE -- only run the last two commands, the stop and remove, when done). Note that this script configures the host port 1434 (NOT the standard 1433) for SQL Server, mapping it to 1433 on the container. This way, your container will not interfere with local 1433 if you have SQL already installed, and a common approach to hosting multiple SQL containers on a host machine is to use incrementing port numbers for each instance. To connect, your server connection string would look like "localhost,1434" to specify the port.
+
+Modify the password, port, and extracted download location (assumes c:\sql) for your environment:
 
 ```powershell
 $SqlPass = "p@ssw0rd"
