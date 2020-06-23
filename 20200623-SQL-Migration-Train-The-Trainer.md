@@ -18,6 +18,11 @@ Download the AdventureWorksLT2017 database and script files below and extract to
 
 [https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip](https://github.com/bhitney/TalkNotes/blob/master/files/sqlttt.zip)
 
+## Tools
+
+* [Azure Data Studio](https://docs.microsoft.com/en-us/sql/azure-data-studio/download-azure-data-studio?view=sql-server-ver15)
+* [Data Migration Assistant](https://www.microsoft.com/en-us/download/details.aspx?id=53595)
+
 ## Use our SQL Server VM
 
 If you'd like to connect to our public SQL Server for this workshop, please use:
