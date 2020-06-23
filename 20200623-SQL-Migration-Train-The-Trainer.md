@@ -21,9 +21,10 @@ Download the AdventureWorksLT2017 database and script files below and extract to
 ## Azure SQL Server
 
 If you'd like to connect to our public SQL Server for this workshop, please use:
-Server: 40.84.211.44
-Username: ocpuser
-Password: p@ssw0rd
+
+* Server: 40.84.211.44
+* Username: ocpuser
+* Password: p@ssw0rd
 
 ## Use Docker for Source
 
