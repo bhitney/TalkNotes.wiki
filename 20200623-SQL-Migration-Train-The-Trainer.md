@@ -23,7 +23,7 @@ Download the AdventureWorksLT2017 database and script files below and extract to
 If you'd like to connect to our public SQL Server for this workshop, please use:
 
 * Server: 40.84.211.44
-* Username: ocpuser
+* Username: sqlttt
 * Password: p@ssw0rd
 
 ## Use Docker locally with SQL Server
