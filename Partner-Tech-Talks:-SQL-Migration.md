@@ -19,6 +19,9 @@ Notes and resources for Partner Tech Talks SQL Migration
 * [What SQL option should I choose?](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-paas-vs-sql-server-iaas)
      * Comparison of the different options: Azure SQL Database, Azure SQL Managed Instance, Azure SQL VMs
 
+# CAF Guidance
+* [SQL CAF Solution Factory](https://github.com/faridabharmal/SQL_CAF_SolutionFactory)
+
 # Case Studies
 * [Azure VMs - TeamSystem](https://customers.microsoft.com/en-us/story/809018-teamsystem-partner-professional-services-sql-server-azure-virtual-machines)
 * [Azure SQL DB Elastic Pools - Paychex](https://customers.microsoft.com/en-us/story/paychex-azure-sql-database-us)
