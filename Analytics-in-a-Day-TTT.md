@@ -1,1 +1,0 @@
-Analytics in a Day TTT placeholder
