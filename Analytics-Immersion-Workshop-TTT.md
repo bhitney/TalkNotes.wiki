@@ -7,3 +7,5 @@ The main content for the workshop can be found here, including slides and lab se
 [Main Content](https://partner.microsoft.com/en-us/asset/collection/analytics-in-a-day#/)
 
 There are essentially 3 components to the workshop: presentations, design session, and hands-on. The content is flexible based on your event specifics.
+
+(more soon)
