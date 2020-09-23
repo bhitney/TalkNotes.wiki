@@ -22,3 +22,5 @@ For more advanced hands-on content, see this What The Hack:
 The What The Hack is designed as a several day hands-on activity, although the time can be adjusted as necessary and the format modified to fit the needs of the group (over lunch breaks for a week or two, for example). 
 
 Differences between the lab and What The Hack: Aside from time-frame, the primary difference between the two is the lab is intended as an introduction to the Synapse, allowing the participant to explore the Synapse environment and capabilities.  The What The Hack goes deeper and tackles a typical migration scenario of an on-premises SQL DW to the cloud.  This content is helpful for those looking to gain experience in migrating SSIS and ETL packages.
+
+* [Partner Yammer Community](https://www.yammer.com/msuspartner/#/threads/inGroup?type=in_group&feedId=2930261)
