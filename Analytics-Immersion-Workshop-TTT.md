@@ -3,6 +3,17 @@
 
 Welcome to the Analytics Immersion Workshop Train the Trainer (TTT). The goal of the TTT is to ensure the Analytics workshops you are hosting will be successful. This wiki serves as a quick reference to the presentation, includes updated information since the recording, and aggregates links for convenience.
 
+## Oct 20, 2020 Resources:
+* [Main content](https://partner.microsoft.com/en-us/asset/collection/analytics-in-a-day#/)
+* [Overview (1 hour) of this session](https://aka.ms/analyticsimmersion)
+* [Main meeting room](https://aka.ms/analyticsmainroom)
+* [Breakout Room 1](https://aka.ms/analyticsbreakoutroom)
+
+Lab configuration:
+(coming soon)
+
+## General Resources:
+
 The main content for the workshop can be found here, including slides and lab setup:
 
 * [Analytics In a Day Main Content](https://partner.microsoft.com/en-us/asset/collection/analytics-in-a-day#/)
