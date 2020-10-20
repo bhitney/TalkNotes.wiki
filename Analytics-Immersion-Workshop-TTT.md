@@ -5,12 +5,30 @@ Welcome to the Analytics Immersion Workshop Train the Trainer (TTT). The goal of
 
 ## Oct 20, 2020 Resources:
 * [Main content](https://partner.microsoft.com/en-us/asset/collection/analytics-in-a-day#/)
+* [Slides for today](https://github.com/bhitney/TalkNotes/raw/master/files/Analytics%20Immersion%20Workshop%20-%2010-20-2020%20-%20short.pptx)
 * [Overview (1 hour) of this session](https://aka.ms/analyticsimmersion)
 * [Main meeting room](https://aka.ms/analyticsmainroom)
 * [Breakout Room 1](https://aka.ms/analyticsbreakoutroom)
 
 Lab configuration:
-(coming soon)
+* [Sign up Link](https://bit.ly/3nYfjt9)
+
+Use activation code ACTIVATE9278. This lab will expire later today (Oct 20).
+
+### Whiteboarding Breakout Session
+
+Use this scenario below for the Whiteboarding session.  We'll break up into teams depending on the size of the group. The first team will stay in the main meeting room, the second team will use the breakout room (links above).  In this whiteboarding session, you'll work as a team to design a solution around the following scenario.  We recommend one person share a screen to diagram/capture specifics using whatever tools you are comfortable with (Visio, Paint, Draw.IO, teams, notepad, etc.).  At the designated time, we'll regroup in the main room and share findings.
+
+> WWI (Wide World Importers) is a wholesale novelty goods importer and distributor operating in the San Francisco bay area.  As a wholesaler, WWI's customers are mostly companies who resell to individuals.  These include specialty stores, supermarkets, tourist attraction shops, etc. All of WWI's customers are located in the United States.
+
+> WWI's architecture consists of two on-premises databases: an OLTP for online/transaction processing, and a data warehouse for analytics.
+
+> WWI wants to modernize their data warehouse in phases. The first stage will be to scale-out their existing data warehouse horizontally. The data warehouse migration will be from their on-premises WWI Data Warehouse to Azure Synapse Analytics. They like to reuse their existing ETL code (SSIS) and leave their source systems as-is (no migration). 
+
+> For the second phase, WWI would like to re-engineer their data warehouse to accommodate larger data sets, semistructured data (CSV/JSON), and real-time ingestion of data.
+
+> For the third phase, WWI would like to rewrite this process entirely from SSIS and is looking for recommendations on how to implement.
+
 
 ## General Resources:
 
