@@ -9,9 +9,11 @@ Welcome to the Analytics Immersion Workshop Train the Trainer (TTT). The goal of
 * [Overview (1 hour) of this session](https://aka.ms/analyticsimmersion)
 * [Main meeting room](https://aka.ms/analyticsmainroom)
 * [Breakout Room 1](https://aka.ms/analyticsbreakoutroom)
+* [Feedback Survey](https://www.microsoftevents.com/profile/form/index.cfm?PKformID=0x11383300abcd)
 
 Lab configuration:
 * [Sign up Link](https://bit.ly/3nYfjt9)
+* [GitHub repo, for reference](https://github.com/solliancenet/azure-synapse-analytics-day)
 
 Use activation code ACTIVATE9278. This lab will expire later today (Oct 20).
 
