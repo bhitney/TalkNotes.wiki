@@ -1,0 +1,41 @@
+DP-900, Azure Data Fundamentals, tests foundational knowledge of core data concepts and how they are implemented in Microsoft Azure data services. This certification is intended for candidates beginning to work with data in the cloud, and often used to prepare for more in-depth certifications like the Azure Database Administrator, Azure Data Engineer, and Azure Data Scientist.
+
+Dates:
+•  4/30
+•  5/14
+•  5/21
+•  5/28
+
+Other Events
+For those seeking in-depth SQL Server content, please check out this SQL Bootcamp series running now. While this is providing readiness for DP-300 (Azure Database Administrator), many concepts apply to both DP-300 and DP-900.  The dates for this series are: 4/22, 4/29, 5/6, 5/13, 5/20, 6/3
+
+Week 1: April 30, 2021 - Explore Core Data Concepts
+-	Exam overview
+-	Core Data Concept
+-	Roles and Responsibilities
+-	Relational Data
+-	Non-relational Data
+-	Data Analytics
+-	Sample Questions / Labs
+
+Week 2: May 14, 2021 - Explore Relational Data
+-	Review Week 1 / Questions
+-	Relational Data Services
+-	Provisioning and Deploying
+-	Querying Relational Data
+-	Sample Questions / Labs
+
+Week 3: May 21, 2021 - Explore Non-Relational Data
+-	Review Week 2 / Questions
+-	Non-relational data offerings
+-	Provisioning and Deploying
+-	Managing non-relational data stores
+-	Sample Questions / Labs
+
+Week 4: May 28, 2021 - Modern Data Warehouse Analytics in Azure
+-	Review Week 3 / Questions
+-	Components of a Modern Data Warehouse
+-	Data Ingestion
+-	Data Storage and Processing
+-	Power BI
+-	Sample Questions / Labs
