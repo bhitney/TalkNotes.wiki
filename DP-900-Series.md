@@ -11,7 +11,7 @@ For those seeking in-depth SQL Server content, please check out this [SQL Bootca
 
 Week 1: April 30, 2021 - [Explore Core Data Concepts](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-core-data-concepts/)
 -	Exam overview
--	Core Data Concept
+-	Core Data Concepts
 -	Roles and Responsibilities
 -	Relational Data
 -	Non-relational Data
