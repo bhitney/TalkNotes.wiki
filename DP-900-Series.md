@@ -1,10 +1,10 @@
 DP-900, Azure Data Fundamentals, tests foundational knowledge of core data concepts and how they are implemented in Microsoft Azure data services. This certification is intended for candidates beginning to work with data in the cloud, and often used to prepare for more in-depth certifications like the Azure Database Administrator, Azure Data Engineer, and Azure Data Scientist.
 
 Dates:
-•  4/30
-•  5/14
-•  5/21
-•  5/28
+* 4/30
+* 5/14
+* 5/21
+* 5/28
 
 Other Events
 For those seeking in-depth SQL Server content, please check out this SQL Bootcamp series running now. While this is providing readiness for DP-300 (Azure Database Administrator), many concepts apply to both DP-300 and DP-900.  The dates for this series are: 4/22, 4/29, 5/6, 5/13, 5/20, 6/3
