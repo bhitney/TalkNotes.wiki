@@ -9,6 +9,8 @@ Dates:
 Other Events
 For those seeking in-depth SQL Server content, please check out this [SQL Bootcamp series](https://aka.ms/mpn/event/sql) running now. While this is providing readiness for DP-300 (Azure Database Administrator), many concepts apply to both DP-300 and DP-900.  The dates for this series are: 4/22, 4/29, 5/6, 5/13, 5/20, 6/3
 
+Various hands-on SQL Workshop labs are located [here](https://github.com/microsoft/sqlworkshops-sql2019workshop).
+
 Week 1: April 30, 2021 - [Explore Core Data Concepts](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-core-data-concepts/)
 -	Exam overview
 -	Core Data Concepts
@@ -39,3 +41,5 @@ Week 4: May 28, 2021 - [Modern Data Warehouse Analytics in Azure](https://docs.m
 -	Data Storage and Processing
 -	Power BI
 -	Sample Questions / Labs
+
+
