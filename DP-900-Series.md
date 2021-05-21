@@ -42,4 +42,10 @@ Week 4: May 28, 2021 - [Modern Data Warehouse Analytics in Azure](https://docs.m
 -	Power BI
 -	Sample Questions / Labs
 
+Week 2 Notes:
+coming soon!
 
+Week 3 Notes:
+[Explore non-relational data in Azure](docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
+* [Cosmos DB Tools](https://gotcosmos.com/tools)
+* [Cosmos DB Query Playground](https://www.documentdb.com/sql/demo)
