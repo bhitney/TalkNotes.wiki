@@ -53,3 +53,4 @@ Week 3 Notes:
 Week 4 Notes:
 [Modern Data Warehouse Analytics in Azure](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-data-warehouse-analytics/)
 * [Tabular vs Multidimensional (not needed for exam)](https://docs.microsoft.com/en-us/analysis-services/comparing-tabular-and-multidimensional-solutions-ssas?view=asallproducts-allversions)
+* [Synapse Pipelines vs ADF](https://docs.microsoft.com/en-us/azure/synapse-analytics/data-integration/concepts-data-factory-differences)
