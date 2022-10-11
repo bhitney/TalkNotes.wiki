@@ -1,3 +1,5 @@
+Link to this page: [https://aka.ms/purviewworkshop](https://aka.ms/purviewworkshop)
+
 Welcome, partners, to the November 1-3, 2022 Microsoft Purview Workshop! This page will serve as a notes and resources page and will be updated frequently. 
 
 **Introduction**
