@@ -8,8 +8,6 @@ The format of this event is a bit different from many of our other workshops. Th
 
 We structured the event to last for 3 days; each day having a 90 minute session for overview and Q&A, while the rest of the time is at your discretion. We've got plenty of well-documented labs to go through, and content recommendations if you'd prefer to sit back and watch. The other benefit of this approach is that it is more time-zone friendly and you can do your lab work when it is most convenient for you -- whether that be in the morning, afternoon, or evening. 
 
-Of course, one obvious challenge to this approach is: what happens if you have a question or problem with the lab? We'll do our best to moderate the Team's channel during off hours, using text and voice as needed. 
-
 **Schedule**
 
 Tuesday, November 1, 2022 Noon - 1:30PM Eastern Time
