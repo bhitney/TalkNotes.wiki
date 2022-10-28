@@ -59,14 +59,22 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 * [Module 3 - Search and Browse](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 * [Module 9 - Integrate with Synapse](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 * [Module 14 - Data Owner Policies](https://github.com/tayganr/purviewlab/blob/main/modules/module14.md)
-* [Module 16 - Data Sharing](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 
 ### Sessions
 * Day 3 Session on Self-Service Data Access
 * [Self-Service Data Access](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access)
 
+## Data Sharing
+
+### Modules
+* [Module 14 - Data Owner Policies](https://github.com/tayganr/purviewlab/blob/main/modules/module14.md)
+* [Module 16 - Data Sharing](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
+
+### Documentation
+* [MS Learn - Data Sharing](https://learn.microsoft.com/en-us/azure/purview/how-to-share-data?tabs=azure-portal)
+
 ## Other
-* [Microsoft Purview DevOps Policies playlist(limited private preview)](https://www.youtube.com/watch?v=YCDJagrgEAI&list=PLlUvFtDNTC9-oloD6dYLaTjfKqpxkt_tM)
+* [Microsoft Purview DevOps Policies playlist (limited private preview)](https://www.youtube.com/watch?v=YCDJagrgEAI&list=PLlUvFtDNTC9-oloD6dYLaTjfKqpxkt_tM)
 
 
 
