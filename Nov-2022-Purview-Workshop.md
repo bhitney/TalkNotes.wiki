@@ -16,7 +16,11 @@ Please refer to your e-mail invite for Teams meeting link.
 
 **Lab Info**
 
+The lab is accessible from Tuesday, Nov 1 Noon through Thursday, Nov 3 5pm Eastern Time. Additionally, labs may be paused when idle, so you may need to go into the lab environment and resume the lab.
 
+We'll be distributing credentials to access the lab environment in the Teams meeting. This lab environment, hosted by Spektra Systems, contains all of the material for the [Purview Lab](https://aka.ms/purviewlab). You can use the VM within the lab environment to access all resources within Purview, or (preferred method) visit the resources tab within the lab and log into the [Azure Portal](https://portal.azure.com) using the provided credentials that are unique to each lab user. The lab contents from the [Purview Lab](https://aka.ms/purviewlab) are conveniently docked to a side navbar.
+
+If you prefer to do the lab in your own environment, you can do so by using the [Purview Lab](https://aka.ms/purviewlab) site directly. Even if you use the Spektra lab environment, please bookmark the [Purview Lab](https://aka.ms/purviewlab) in case you'd like access and material after the workshop.
 
 **Agenda**
 
