@@ -70,6 +70,9 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 * [Module 14 - Data Owner Policies](https://github.com/tayganr/purviewlab/blob/main/modules/module14.md)
 * [Module 16 - Data Sharing](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 
+### Sessions
+* [YouTube - In-place Data Sharing](https://www.youtube.com/watch?v=95PKeW_aYQo)
+
 ### Documentation
 * [MS Learn - Data Sharing](https://learn.microsoft.com/en-us/azure/purview/how-to-share-data?tabs=azure-portal)
 
