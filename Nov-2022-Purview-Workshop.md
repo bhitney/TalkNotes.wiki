@@ -49,6 +49,10 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 * Day 2 Session on Custom Lineage
 * [Azure SQL Database Lineage](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/purview-lineage-azure-sql-db)
 
+### Documentation
+* [MS Learn Lineage User Guide](https://learn.microsoft.com/en-us/azure/purview/catalog-lineage-user-guide)
+  * Lineage guides for Azure Data Factory, Azure Data Share, Synapse Analytics, Power BI, Spark, and SSIS
+
 ## Self-Service Data Access
 
 ### Modules
