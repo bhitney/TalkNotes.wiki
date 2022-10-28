@@ -34,6 +34,10 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 * [Microsoft Azure Data Governance Overview](https://microsoft.github.io/PartnerResources/skilling/modern-analytics-academy/data-governance)
 * [What is Data Governance?](https://microsoft.github.io/PartnerResources/skilling/modern-analytics-academy/vignettes/what-is-data-gov)
 * [Understanding Resource Sets for files in a Data Lake](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/purview-resource-sets)
+* [Ignite Session: Microsoft Purview Data Loss Prevention](https://ignite.microsoft.com/en-US/sessions/00fbe171-a1ce-4c27-ba42-c2694759fff1?source=sessions)
+* [Ignite Session: A simple approach to data protection](https://ignite.microsoft.com/en-US/sessions/73845a4c-999e-4bc2-874c-a666868c228a?source=sessions)
+* [Ignite Session: Master Data Management with Profisee](https://ignite.microsoft.com/en-US/sessions/45696b3f-3409-4d7f-b731-18dc50e7fd9a?source=sessions)
+* [Ignite Session: Get started with discovering, protecting, and governing sensitive data (information protection)](https://ignite.microsoft.com/en-US/sessions/be209b71-4df3-4b6e-a511-3246319a284b?source=sessions)
 
 ## Lineage
 
