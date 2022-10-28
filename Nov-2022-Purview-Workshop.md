@@ -11,12 +11,11 @@ This workshop will have three 'lunch-time' sessions November 1-3 from Noon to 1:
 Please refer to your e-mail invite for Teams meeting link.
 
 * Tuesday, November 1, 2022 Noon - 1:30PM Eastern Time
-   * test
+   * Welcome, Purview Overview, Lab Setup, Resources
 * Wednesday, November 2, 2022 Noon - 1:30PM Eastern Time
+   * Day 1 Review/Q&A, Next modules, Data Lineage mini-session
 * Thursday, November 3, 2022 Noon - 1:30PM Eastern Time
-
-**Agenda**
-* Da
+   * Day 2 Review/Q&A, Next modules, Self-service data access mini-session, wrap-up
 
 **Lab Info**
 
