@@ -11,9 +11,7 @@ This workshop will have three 'lunch-time' sessions November 1-3 from Noon to 1:
 Please refer to your e-mail invite for Teams meeting link.
 
 Tuesday, November 1, 2022 Noon - 1:30PM Eastern Time
-
 Wednesday, November 2, 2022 Noon - 1:30PM Eastern Time
-
 Thursday, November 3, 2022 Noon - 1:30PM Eastern Time
 
 **Lab Info**
