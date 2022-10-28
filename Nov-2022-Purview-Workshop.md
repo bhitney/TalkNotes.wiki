@@ -30,6 +30,11 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 ## All Attendees
 * Modules 1 & 2 of the [Purview Lab](https://aka.ms/purviewlab) for a baseline environment.
 
+## General Knowledge
+* [Microsoft Azure Data Governance Overview](https://microsoft.github.io/PartnerResources/skilling/modern-analytics-academy/data-governance)
+* [What is Data Governance?](https://microsoft.github.io/PartnerResources/skilling/modern-analytics-academy/vignettes/what-is-data-gov)
+* [Understanding Resource Sets for files in a Data Lake](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/purview-resource-sets)
+
 ## Lineage
 
 ### Modules
@@ -45,8 +50,15 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 ### Modules
 * [Module 3 - Search and Browse](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 * [Module 9 - Integrate with Synapse](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
+* [Module 14 - Data Owner Policies](https://github.com/tayganr/purviewlab/blob/main/modules/module14.md)
 * [Module 16 - Data Sharing](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 
 ### Sessions
+* Day 3 Session on Self-Service Data Access
 * [Self-Service Data Access](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access)
+
+## Other
+* [Microsoft Purview DevOps Policies playlist(limited private preview)](https://www.youtube.com/watch?v=YCDJagrgEAI&list=PLlUvFtDNTC9-oloD6dYLaTjfKqpxkt_tM)
+
+
 
