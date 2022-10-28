@@ -2,11 +2,11 @@ Link to this page: [https://aka.ms/purviewworkshop](https://aka.ms/purviewworksh
 
 Welcome, partners, to the November 1-3, 2022 Microsoft Purview Workshop! This page will serve as a notes and resources page and will be updated frequently. 
 
-**Introduction**
+# Introduction
 
 This workshop will have three 'lunch-time' sessions November 1-3 from Noon to 1:30pm Eastern Time. We structured the event to last for 3 days; each day having a 90 minute session for overview and Q&A, while the rest of the time is at your discretion. We've got plenty of well-documented labs to go through, and content recommendations if you'd prefer to sit back and watch. Please approach the content at a time that is convenient for you!  
 
-**Meeting Schedule**
+# Meeting Schedule
 
 Please refer to your e-mail invite for Teams meeting link.
 
@@ -17,7 +17,7 @@ Please refer to your e-mail invite for Teams meeting link.
 * Thursday, November 3, 2022 Noon - 1:30PM Eastern Time
    * Day 2 Review/Q&A, Next modules, Self-service data access mini-session, wrap-up
 
-**Lab Info**
+# Lab Info
 
 The lab is accessible from Tuesday, Nov 1 Noon through Thursday, Nov 3 5pm Eastern Time. Additionally, labs may be paused when idle, so you may need to go into the lab environment and resume the lab.
 
@@ -25,7 +25,7 @@ We'll be distributing credentials to access the lab environment in the Teams mee
 
 If you prefer to do the lab in your own environment, you can do so by using the [Purview Lab](https://aka.ms/purviewlab) site directly. [Module 0 of the lab](https://github.com/tayganr/purviewlab/blob/main/modules/module00.md) contains prerequisites and an template to deploy the needed resources. Even if you use the Spektra lab environment, please bookmark the [Purview Lab](https://aka.ms/purviewlab) in case you'd like access and material after the workshop.
 
-** Suggested Learning Paths **
+# Suggested Learning Paths 
 
 All Attendees
 * Modules 1 & 2 of the [Purview Lab](https://aka.ms/purviewlab) for a baseline environment.
@@ -36,4 +36,10 @@ Lineage
 Sessions:
 * Day 2 Session on Custom Lineage
 * [Azure SQL Database Lineage](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/purview-lineage-azure-sql-db)
+
+Self-Service Data Access
+Module 3 (Search and Browse)
+Module 9 (Integrate with Synapse)
+Module 16 (Data Sharing)
+https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access
 
