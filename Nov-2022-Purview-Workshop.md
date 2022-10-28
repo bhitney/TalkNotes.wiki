@@ -11,8 +11,12 @@ This workshop will have three 'lunch-time' sessions November 1-3 from Noon to 1:
 Please refer to your e-mail invite for Teams meeting link.
 
 * Tuesday, November 1, 2022 Noon - 1:30PM Eastern Time
+   * test
 * Wednesday, November 2, 2022 Noon - 1:30PM Eastern Time
 * Thursday, November 3, 2022 Noon - 1:30PM Eastern Time
+
+**Agenda**
+* Da
 
 **Lab Info**
 
@@ -22,7 +26,6 @@ We'll be distributing credentials to access the lab environment in the Teams mee
 
 If you prefer to do the lab in your own environment, you can do so by using the [Purview Lab](https://aka.ms/purviewlab) site directly. Even if you use the Spektra lab environment, please bookmark the [Purview Lab](https://aka.ms/purviewlab) in case you'd like access and material after the workshop.
 
-**Agenda**
 
 
 
