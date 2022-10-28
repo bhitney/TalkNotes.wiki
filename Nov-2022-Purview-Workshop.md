@@ -27,19 +27,26 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 
 # Suggested Learning Paths 
 
-All Attendees
+## All Attendees
 * Modules 1 & 2 of the [Purview Lab](https://aka.ms/purviewlab) for a baseline environment.
 
-Lineage
+## Lineage
+
+### Modules
 * [Module 6 - Lineage](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
 * [Module 15 - Azure SQL DB Lineage](https://github.com/tayganr/purviewlab/blob/main/modules/module15.md)
-Sessions:
+
+### Sessions
 * Day 2 Session on Custom Lineage
 * [Azure SQL Database Lineage](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/purview-lineage-azure-sql-db)
 
-Self-Service Data Access
-Module 3 (Search and Browse)
-Module 9 (Integrate with Synapse)
-Module 16 (Data Sharing)
-https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access
+## Self-Service Data Access
+
+### Modules
+* [Module 3 - Search and Browse](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
+* [Module 9 - Integrate with Synapse](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
+* [Module 16 - Data Sharing](https://github.com/tayganr/purviewlab/blob/main/modules/module06.md)
+
+### Sessions
+* [Self-Service Data Access](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access)
 
