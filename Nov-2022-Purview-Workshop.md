@@ -38,6 +38,7 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 * [Ignite Session: A simple approach to data protection](https://ignite.microsoft.com/en-US/sessions/73845a4c-999e-4bc2-874c-a666868c228a?source=sessions)
 * [Ignite Session: Master Data Management with Profisee](https://ignite.microsoft.com/en-US/sessions/45696b3f-3409-4d7f-b731-18dc50e7fd9a?source=sessions)
 * [Ignite Session: Get started with discovering, protecting, and governing sensitive data (information protection)](https://ignite.microsoft.com/en-US/sessions/be209b71-4df3-4b6e-a511-3246319a284b?source=sessions)
+* [SiliconAngle article on latest data and analytics updates](https://siliconangle.com/2022/10/12/microsoft-boosts-azures-big-data-credentials-flurry-database-related-enhancements/)
 
 ## Lineage
 
@@ -79,5 +80,13 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 ## Other
 * [Microsoft Purview DevOps Policies playlist (limited private preview)](https://www.youtube.com/watch?v=YCDJagrgEAI&list=PLlUvFtDNTC9-oloD6dYLaTjfKqpxkt_tM)
 
+## Ongoing Learning
+* [Purview Lab](https://aka.ms/purviewlab)
+* [Data Governance Academy (DGA)](https://aka.ms/dga)
+* [Modern Analytics Academy (MAA)](https://aka.ms/maa)
+* [What The Hack (WTH)](https://aka.ms/wth)
+   * [Hack 51 - Data Governance with Microsoft Purview](https://microsoft.github.io/WhatTheHack/051-MicrosoftPurview/)
+   * [Hack 43 - SQL Modernization and Migration, Challenge 6)(https://microsoft.github.io/WhatTheHack/043-SQLModernization/)
+   * Other modules/hacks under development
 
 
