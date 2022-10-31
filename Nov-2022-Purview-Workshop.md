@@ -86,7 +86,7 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 * [Modern Analytics Academy (MAA)](https://aka.ms/maa)
 * [What The Hack (WTH)](https://aka.ms/wth)
    * [Hack 51 - Data Governance with Microsoft Purview](https://microsoft.github.io/WhatTheHack/051-MicrosoftPurview/)
-   * [Hack 43 - SQL Modernization and Migration, Challenge 6)(https://microsoft.github.io/WhatTheHack/043-SQLModernization/)
+   * [Hack 43 - SQL Modernization and Migration, Challenge 6](https://microsoft.github.io/WhatTheHack/043-SQLModernization/)
    * Other modules/hacks under development
 
 
