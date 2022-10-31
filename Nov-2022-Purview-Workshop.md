@@ -63,7 +63,7 @@ If you prefer to do the lab in your own environment, you can do so by using the 
 
 ### Sessions
 * Day 3 Session on Self-Service Data Access
-* [Self-Service Data Access](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access)
+* [Self-Service Data Access - Data Governance Academy Session](https://microsoft.github.io/PartnerResources/skilling/data-governance-academy/microsoft-purview-self-service-data-access)
 
 ## Data Sharing
 
