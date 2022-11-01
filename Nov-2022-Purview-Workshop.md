@@ -4,7 +4,7 @@ Welcome, partners, to the November 1-3, 2022 Microsoft Purview Workshop! This pa
 
 # Introduction
 
-This workshop will have three 'lunch-time' sessions November 1-3 from Noon to 1:30pm Eastern Time. We structured the event to last for 3 days; each day having a 90 minute session for overview and Q&A, while the rest of the time is at your discretion. We've got plenty of well-documented labs to go through, and content recommendations if you'd prefer to sit back and watch. Please approach the content at a time that is convenient for you!  
+This workshop will have three 'lunch-time' sessions November 1-3 from Noon to 1:30pm Eastern Time. We structured the event to last for 3 days; each day having a 90 minute session for overview and Q&A. Labs can be worked on at your discretion -- you can work on them at whatever time works best for you! We've got plenty of well-documented labs to go through, as well as content recommendations based on area of interest. 
 
 # Meeting Schedule
 
@@ -13,13 +13,13 @@ Please refer to your e-mail invite for Teams meeting link.
 * Tuesday, November 1, 2022 Noon - 1:30PM Eastern Time
    * Welcome, Purview Overview, Lab Setup, Resources
 * Wednesday, November 2, 2022 Noon - 1:30PM Eastern Time
-   * Day 1 Review/Q&A, Next modules, Data Lineage mini-session
+   * Day 1 Review/Q&A, Next modules, Pricing Overview, Data Lineage mini-session
 * Thursday, November 3, 2022 Noon - 1:30PM Eastern Time
-   * Day 2 Review/Q&A, Next modules, Self-service data access mini-session, wrap-up
+   * Day 2 Review/Q&A, Next modules, Self-service data access mini-session, Roadmap Q&A, wrap-up
 
 # Lab Info
 
-The lab is accessible from Tuesday, Nov 1 Noon through Thursday, Nov 3 5pm Eastern Time. Additionally, labs may be paused when idle, so you may need to go into the lab environment and resume the lab.
+The lab is accessible from Tuesday, Nov 1 Noon through Thursday, Nov 3 5pm Eastern Time. Labs may be paused when idle, so you may need to go into the lab environment and resume the lab.
 
 We'll be distributing credentials to access the lab environment in the Teams meeting. This lab environment, hosted by Spektra Systems, contains all of the material for the [Purview Lab](https://aka.ms/purviewlab). You can use the VM within the lab environment to access all resources within Purview, or (preferred method) visit the resources tab within the lab and log into the [Azure Portal](https://portal.azure.com) using the provided credentials that are unique to each lab user. The lab contents from the [Purview Lab](https://aka.ms/purviewlab) are conveniently docked to a side navbar.
 
