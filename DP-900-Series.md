@@ -44,7 +44,7 @@ Session 4 4/21/23 - [Modern Data Warehouse Analytics in Azure](https://docs.micr
 -	Sample Questions / Labs
 
 Session 1 Notes:
-tbd
+* [Study Guide](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4wsKZ)
 
 Session 2 Notes:
 tbd
