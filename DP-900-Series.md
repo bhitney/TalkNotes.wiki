@@ -1,11 +1,11 @@
 DP-900, Azure Data Fundamentals, tests foundational knowledge of core data concepts and how they are implemented in Microsoft Azure data services. This certification is intended for candidates beginning to work with data in the cloud, and often used to prepare for more in-depth certifications like the Azure Database Administrator, Azure Data Engineer, and Azure Data Scientist.
 
 Dates:
-* 3/24/23
-* 3/31/23
+* 3/24/23 - Session 1 - Explore Core Data Concepts
+* 3/31/23 - Session 2 - Explore Relational Data
 * 4/7/23 - Office Hours
-* 4/14/23
-* 4/21/23
+* 4/14/23 - Session 3 - Explore Non-Relational Data
+* 4/21/23 - Session 4 - Modern Data Warehouse Analytics in Azure
 * 4/28/23 - Office Hours
 * 5/5/23 - Office Hours
 * 5/12/23 - Office Hours
