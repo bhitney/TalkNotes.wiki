@@ -24,8 +24,6 @@ Session 1 3/24/23 - [Explore Core Data Concepts](https://docs.microsoft.com/en-u
 Session 1 Notes:
 * [Study Guide](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4wsKZ)
 
-
-
 Session 2 3/31/23 - [Explore Relational Data](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-relational-data/)
 -	Review Week 1 / Questions
 -	Relational Data Services
@@ -34,8 +32,7 @@ Session 2 3/31/23 - [Explore Relational Data](https://docs.microsoft.com/en-us/l
 -	Sample Questions / Labs
 
 Session 2 Notes:
-tbd
-
+Coming soon!
 
 Session 3 4/14/23 - [Explore Non-Relational Data](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
 -	Review Week 2 / Questions
@@ -48,6 +45,7 @@ Session 3 Notes:
 [Explore non-relational data in Azure](docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
 * [Cosmos DB Tools](https://gotcosmos.com/tools)
 * [Cosmos DB Query Playground](https://www.documentdb.com/sql/demo)
+
 Session 4 4/21/23 - [Modern Data Warehouse Analytics in Azure](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-data-warehouse-analytics/)
 -	Review Week 3 / Questions
 -	Components of a Modern Data Warehouse
@@ -55,10 +53,6 @@ Session 4 4/21/23 - [Modern Data Warehouse Analytics in Azure](https://docs.micr
 -	Data Storage and Processing
 -	Power BI
 -	Sample Questions / Labs
-
-
-
-
 
 Session 4 Notes:
 * [Modern Data Warehouse Analytics in Azure](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-data-warehouse-analytics/)
