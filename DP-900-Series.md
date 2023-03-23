@@ -23,6 +23,7 @@ Session 1 3/24/23 - [Explore Core Data Concepts](https://docs.microsoft.com/en-u
 
 Session 1 Notes:
 * [Exam DP-900 Cert Page](https://learn.microsoft.com/en-us/certifications/exams/dp-900/)
+* [All Data related Exams](https://learn.microsoft.com/en-us/certifications/browse/?roles=data-analyst%2Cdata-engineer%2Cdata-scientist%2Cdatabase-administrator)
 * [Study Guide](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4wsKZ)
 
 Session 2 3/31/23 - [Explore Relational Data](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-relational-data/)
@@ -43,7 +44,7 @@ Session 3 4/14/23 - [Explore Non-Relational Data](https://docs.microsoft.com/en-
 -	Sample Questions / Labs
 
 Session 3 Notes:
-[Explore non-relational data in Azure](docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
+* [Explore non-relational data in Azure](docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
 * [Cosmos DB Tools](https://gotcosmos.com/tools)
 * [Cosmos DB Query Playground](https://www.documentdb.com/sql/demo)
 
