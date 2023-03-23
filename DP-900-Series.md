@@ -25,6 +25,7 @@ Session 1 Notes:
 * [Exam DP-900 Cert Page](https://learn.microsoft.com/en-us/certifications/exams/dp-900/)
 * [All data related Exams](https://learn.microsoft.com/en-us/certifications/browse/?roles=data-analyst%2Cdata-engineer%2Cdata-scientist%2Cdatabase-administrator)
 * [Study Guide](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4wsKZ)
+* [Exam Sandbox](https://aka.ms/examsandbox)
 
 Session 2 3/31/23 - [Explore Relational Data](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-relational-data/)
 -	Review Week 1 / Questions
