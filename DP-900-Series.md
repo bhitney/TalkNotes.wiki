@@ -1,3 +1,5 @@
+aka.ms link to this page: [https://aka.ms/dp900prep](https://aka.ms/dp900prep)
+
 DP-900, Azure Data Fundamentals, tests foundational knowledge of core data concepts and how they are implemented in Microsoft Azure data services. This certification is intended for candidates beginning to work with data in the cloud, and often used to prepare for more in-depth certifications like the Azure Database Administrator, Azure Data Engineer, and Azure Data Scientist.
 
 Dates:
