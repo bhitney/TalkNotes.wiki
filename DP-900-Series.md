@@ -37,7 +37,8 @@ Session 2 3/31/23 - [Explore Relational Data](https://docs.microsoft.com/en-us/l
 -	Sample Questions / Labs
 
 Session 2 Notes:
-
+* [DP-300 - Administering Azure SQL Solutions](https://learn.microsoft.com/en-us/certifications/exams/dp-300)
+  * If interested in going deep on Azure SQL solutions
 
 Session 3 4/14/23 - [Explore Non-Relational Data](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
 -	Review Week 2 / Questions
