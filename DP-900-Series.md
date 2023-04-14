@@ -48,10 +48,8 @@ Session 3 4/14/23 - [Explore Non-Relational Data](https://docs.microsoft.com/en-
 -	Sample Questions / Labs
 
 Session 3 Notes:
-* [Explore non-relational data in Azure](docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
+* [Explore non-relational data in Azure](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-non-relational-data/)
 * [Explore Cosmos DB](https://learn.microsoft.com/en-us/training/modules/explore-azure-cosmos-db/)
-* [Cosmos DB Tools](https://gotcosmos.com/tools)
-* [Cosmos DB Query Playground](https://www.documentdb.com/sql/demo)
 
 Session 4 4/21/23 - [Modern Data Warehouse Analytics in Azure](https://docs.microsoft.com/en-us/learn/paths/azure-data-fundamentals-explore-data-warehouse-analytics/)
 -	Review Week 3 / Questions
