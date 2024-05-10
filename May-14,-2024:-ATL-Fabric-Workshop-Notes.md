@@ -4,6 +4,7 @@
 * Original GitHub repo with Labs: [https://aka.ms/fabricrealtimelab](https://aka.ms/fabricrealtimelab)
 * Azure Portal: [https://portal.azure.com](https://portal.azure.com)
 * Fabric Portal: [https://app.fabric.microsoft.com](https://app.fabric.microsoft.com)
+* Eval Form for End of Day: [Fabric Event Eval](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR5UnTHndg5dHvqF4p45wkjZURTlBSEdIUVNGSzc5MVRPOUdCUlo3TzMwTy4u&origin=QRCode&qrcodeorigin=presentation)
 
 Lab Access and Information
 
