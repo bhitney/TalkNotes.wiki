@@ -8,3 +8,6 @@ Lab Access and Information
 
 Our Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/2cedda27-edce-4710-b30f-ac54123a006a)
+
+Module Notes:
+
