@@ -2,11 +2,15 @@
 
 * This page: [https://aka.ms/fabricatl](https://aka.ms/fabricatl)
 * Original GitHub repo with Labs: [https://aka.ms/fabricrealtimelab](https://aka.ms/fabricrealtimelab)
+* Azure Portal: [https://portal.azure.com](https://portal.azure.com)
+* Fabric Portal: [https://app.fabric.microsoft.com](https://app.fabric.microsoft.com)
 
 Lab Access and Information
 
 * Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
 * Key: xxx
+
+Within the lab, retrieve your username and password and keep them handy (such as in a notepad window). You may use the VM provided in the lab, or log in using your own browser. 
 
 ## Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/2cedda27-edce-4710-b30f-ac54123a006a)
