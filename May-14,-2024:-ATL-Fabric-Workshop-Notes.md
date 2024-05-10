@@ -20,8 +20,9 @@ There are several changes in the labs that are covered in these notes below.
 The beginning of this lab deploys resources into an Azure environment using a trial Azure Pass. We have deployed an Event Hub for the class to share, so these steps are optional. If you would like to follow along with the lab to deploy your own environment, you can do so! In Module 1, you can skip Task 4 (Log Analytics), Task 5 (Create Fabric Capacity), and Task 6 (Create Storage Account). 
 
 Access Information on the EventHub:
-Event Hub Namespace:
-Event Hub: 
-Event Hub SAS Key: 
-SAS Key: 
+
+* Event Hub Namespace:
+* Event Hub: 
+* Event Hub SAS Key: 
+* SAS Key: 
 
