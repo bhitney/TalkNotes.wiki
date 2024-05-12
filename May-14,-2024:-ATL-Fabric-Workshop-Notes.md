@@ -13,7 +13,7 @@ Content Origin (for reference, outside of lab):
 
 Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
-* Key: xxx
+* Key: coming soon
 
 Within the lab, retrieve your username and password and keep them handy (such as in a notepad window). You may use the VM provided in the lab, or log in using your own browser. 
 
