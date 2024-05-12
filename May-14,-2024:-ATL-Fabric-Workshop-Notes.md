@@ -1,18 +1,17 @@
 ## Links
 
 * This page: [https://aka.ms/fabricatl](https://aka.ms/fabricatl)
+* Eval Form for End of Day: [Fabric Event Eval](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR5UnTHndg5dHvqF4p45wkjZURTlBSEdIUVNGSzc5MVRPOUdCUlo3TzMwTy4u&origin=QRCode&qrcodeorigin=presentation)
 
-Portals
+Portals:
 * Azure Portal: [https://portal.azure.com](https://portal.azure.com)
 * Fabric Portal: [https://app.fabric.microsoft.com](https://app.fabric.microsoft.com)
 
-Content Origin (for reference, outside of lab)
+Content Origin (for reference, outside of lab):
 * Original GitHub repo with Labs: [https://aka.ms/fabricrealtimelab](https://aka.ms/fabricrealtimelab)
 * Resources Zip File: [https://aka.ms/fabricrealtimelab-resources](https://aka.ms/fabricrealtimelab-resources)
 
-* Eval Form for End of Day: [Fabric Event Eval](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR5UnTHndg5dHvqF4p45wkjZURTlBSEdIUVNGSzc5MVRPOUdCUlo3TzMwTy4u&origin=QRCode&qrcodeorigin=presentation)
-
-Lab Access and Information
+Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
 * Key: xxx
 
