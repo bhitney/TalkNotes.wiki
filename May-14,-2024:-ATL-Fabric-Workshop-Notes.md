@@ -52,15 +52,7 @@ Task 9: Get data with Eventstream
 
 ### This page: https://aka.ms/fabricatl
 
-# EventHub 2
 
-Namespace: ehns-33beab-fabricworkshop
-
-Event Hub: stockeventhub
-
-Event Hub SAS: stockeventhub_sas
-
-Key: DMe2aMKKmrb13qhIQZw4ry68cKYrE6Vdn+AEhN2uLoA=
 
 
 
