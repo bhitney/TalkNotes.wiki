@@ -61,3 +61,11 @@ Event Hub SAS: stockeventhub_sas
 SAS Key: MM6RQ6LsVKSbLG741XFH9KtsUWu7ILLXE+AEhOoTwyE=
 
 Consumer Key: See Proctor
+
+
+---
+Namespace: ehns-13e34b-fabricworkshop
+Event Hub: stockeventhub
+Event Hub SAS: stockeventhub_sas
+Key: 8pSVru2VHpHVw0JFEt3HV9N+kJ3qhuCnl+AEhP3oReo=
+---
