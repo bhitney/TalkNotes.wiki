@@ -50,6 +50,8 @@ Task 9: Get data with Eventstream
 
 ## Group Event Hub:
 
+### This page: https://aka.ms/fabricatl
+
 Event Hub Namespace: ehns-fabricatl-fabricworkshop
 
 Event Hub: stockeventhub
