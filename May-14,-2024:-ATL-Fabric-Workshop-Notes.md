@@ -48,7 +48,7 @@ Task 8: Deploy the app via Azure Container Instance
 
 Task 9: Get data with Eventstream
 
-Group Event Hub:
+## Group Event Hub:
 
 Event Hub Namespace: ehns-fabricatl-fabricworkshop
 
