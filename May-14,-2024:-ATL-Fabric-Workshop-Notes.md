@@ -51,7 +51,11 @@ Task 9: Get data with Eventstream
 Group Event Hub:
 
 Event Hub Namespace: ehns-fabricatl-fabricworkshop
+
 Event Hub: stockeventhub
+
 Event Hub SAS: stockeventhub_sas
+
 SAS Key: MM6RQ6LsVKSbLG741XFH9KtsUWu7ILLXE+AEhOoTwyE=
+
 Consumer Key: See Proctor
