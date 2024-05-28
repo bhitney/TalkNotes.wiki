@@ -30,29 +30,21 @@ There are several changes in the labs that are covered in these notes below.
 
 For this first exercise, we'll setup both the Fabric and Azure environment; Tasks 4-7 can be skipped. In task 8, we'll deploy the app and then consume the data with the Eventstream (task 9).
 
-Exercise 1: Environment Setup
+### Exercise 1: Environment Setup
 
-Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
-
-Task 2: Start the Microsoft Fabric trial
-
-Task 3: Redeem Azure Pass
-
-Skip Task 4: Log Analytics Contributor role assignment
-
-Skip Task 5: Create Fabric Capacity and Workspace
-
-Skip Task 6: Create Storage Account
-
-Skip Task 7: Create a Fabric workspace
-
-Task 8: Deploy the app via Azure Container Instance
-
-Task 9: Get data with Eventstream
+* Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
+* Task 2: Start the Microsoft Fabric trial
+* Task 3: Redeem Azure Pass
+* Skip Task 4: Log Analytics Contributor role assignment
+* Skip Task 5: Create Fabric Capacity and Workspace
+* Skip Task 6: Create Storage Account
+* Skip Task 7: Create a Fabric workspace
+* Task 8: Deploy the app via Azure Container Instance
+* Task 9: Get data with Eventstream
 
 ## Group Event Hub:
+tbd
 
-### This page: https://aka.ms/fabricatl
 
 
 
