@@ -1,6 +1,4 @@
-# Fabric Workshop - Toronto (June 6, 2024)
-
-Welcome to the Fabric Workshop wiki page.
+Welcome to the Fabric Workshop wiki page. This page contains all of the links you will need for today's content, plus any changes/workarounds that may be needed. We hope you enjoy the day!
 
 ## Links
 
