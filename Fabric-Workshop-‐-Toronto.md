@@ -17,7 +17,9 @@ Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
 * Key: ---
 
-Within the lab, retrieve your username and password and keep them handy (such as in a notepad window). You may use the VM provided in the lab, or log in using your own browser. 
+Within the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). You may use the VM provided in the lab, and you may also log in using your own browser:
+
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/7fb3f4ff-9bee-4beb-9d08-502aa8ce9ece)
 
 ## Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/66234634-9125-47a7-ad88-334b8a88dd03)
