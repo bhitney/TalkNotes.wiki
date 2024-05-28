@@ -17,7 +17,7 @@ Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
 * Key: ---
 
-Within the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). You may use the VM provided in the lab, and you may also log in using your own browser:
+Within the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). The Azure promo code is used to activate an Azure trial environment. You may use the VM provided in the lab, and you may also log in using your own browser:
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/7fb3f4ff-9bee-4beb-9d08-502aa8ce9ece)
 
