@@ -1,6 +1,10 @@
+# Fabric Workshop - Toronto (June 6, 2024)
+
+Welcome to the Fabric Workshop wiki page.
+
 ## Links
 
-* This page: [https://aka.ms/fabricatl](https://aka.ms/fabricatl)
+* This page: [https://aka.ms/fabric-toronto](https://aka.ms/fabric-toronto)
 * Eval Form for End of Day: [Fabric Event Eval](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR5UnTHndg5dHvqF4p45wkjZURTlBSEdIUVNGSzc5MVRPOUdCUlo3TzMwTy4u&origin=QRCode&qrcodeorigin=presentation)
 
 Portals:
