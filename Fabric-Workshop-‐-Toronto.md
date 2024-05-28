@@ -17,10 +17,6 @@ Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
 * Key: ---
 
-Within the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). The Azure promo code is used to activate an Azure trial environment. You may use the VM provided in the lab, and you may also log in using your own browser:
-
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/7fb3f4ff-9bee-4beb-9d08-502aa8ce9ece)
-
 ## Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/66234634-9125-47a7-ad88-334b8a88dd03)
 
@@ -30,9 +26,22 @@ There are several changes in the labs that are covered in these notes below.
 
 ## LAB: Ingesting Data using RTA
 
-For this first exercise, we'll setup both the Fabric and Azure environment; Tasks 4-7 can be skipped. In task 8, we'll deploy the app and then consume the data with the Eventstream (task 9).
+After launching the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). The Azure promo code is used to activate an Azure trial environment. You may use the VM provided in the lab, and you may also log in using your own browser:
+
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/7fb3f4ff-9bee-4beb-9d08-502aa8ce9ece)
 
 ### Exercise 1: Environment Setup
+
+The data generator app we've built uses a container and Event Hub that is deployed in Azure. If you'd like to deploy this yourself, you can do so either using your own Azure subscription (~$1.70/day), or redeem an Azure Pass free trial using the promo code on the Resources tab. However, to help streamline the day, we've deployed the generator for the group, so you will not need Azure access if you'd like to use the group Event Hub. Connection details are included here and also distributed to each attendee.
+
+If you are using the group Event Hub, you only need to do these Tasks in the module -- essentially skipping Task 3-8:
+
+* Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
+* Task 2: Start the Microsoft Fabric trial
+* [Skip 3-8]
+* Task 9: Get data with Eventstream
+
+If you'd like to deploy the app yourself, follow these steps:
 
 * Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
 * Task 2: Start the Microsoft Fabric trial
@@ -46,9 +55,4 @@ For this first exercise, we'll setup both the Fabric and Azure environment; Task
 
 ## Group Event Hub:
 tbd
-
-
-
-
-
 
