@@ -20,7 +20,7 @@ Lab Access and Information:
 Within the lab, retrieve your username and password and keep them handy (such as in a notepad window). You may use the VM provided in the lab, or log in using your own browser. 
 
 ## Agenda:
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/2cedda27-edce-4710-b30f-ac54123a006a)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/66234634-9125-47a7-ad88-334b8a88dd03)
 
 ## Module Notes:
 
