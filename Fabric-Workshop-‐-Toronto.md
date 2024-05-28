@@ -55,5 +55,4 @@ If you'd like to deploy the app yourself, follow these steps:
 
 ## Group Event Hub:
 tbd
-
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/04d77dd4-a9e8-47ab-9db1-56514fa2fe58)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/0553ab0d-e287-4fe2-b455-304970539c54)
