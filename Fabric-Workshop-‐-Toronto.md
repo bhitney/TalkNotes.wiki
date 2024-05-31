@@ -48,6 +48,7 @@ If you are using the group Event Hub, you only need to do these Tasks in the mod
 * Skip Task 4: Log Analytics Contributor role assignment
 * Skip Task 5: Create Storage Account
 * **Task 6: Create Fabric Workspace**
+  * When naming your workspace, you will likely need to make the name globally unique. Instead of "RealTimeWorkspace", add your initials, firstname, or change the name as you see fit. All items from the workshop today will go into this workspace.
 * Skip Task 7: Deploy the app via Azure Container Instance
 * **Task 8: Get data with Eventstream**
 
@@ -59,6 +60,7 @@ If you'd like to deploy the app yourself, follow these steps:
 * Skip Task 4: Log Analytics Contributor role assignment
 * Skip Task 5: Create Storage Account
 * **Task 6: Create Fabric Workspace**
+  * When naming your workspace, you will likely need to make the name globally unique. Instead of "RealTimeWorkspace", add your initials, firstname, or change the name as you see fit. All items from the workshop today will go into this workspace.
 * **Task 7: Deploy the app via Azure Container Instance**
 * **Task 8: Get data with Eventstream**
 
