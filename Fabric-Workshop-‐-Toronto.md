@@ -42,47 +42,29 @@ The data generator app we've built uses a container and Event Hub that is deploy
 
 If you are using the group Event Hub, you only need to do these Tasks in the module:
 
-* **Task 1:** Sign in to Power BI account and sign up for the free Microsoft Fabric trial
-* Task 2: Start the Microsoft Fabric trial
+* **Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial**
+* **Task 2: Start the Microsoft Fabric trial**
 * Skip Task 3: Redeem Azure Pass
 * Skip Task 4: Log Analytics Contributor role assignment
 * Skip Task 5: Create Storage Account
-* Task 6: Create Fabric Workspace
+* **Task 6: Create Fabric Workspace**
 * Skip Task 7: Deploy the app via Azure Container Instance
-* Task 8: Get data with Eventstream
+* **Task 8: Get data with Eventstream**
 
 If you'd like to deploy the app yourself, follow these steps:
 
-* Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
-* Task 2: Start the Microsoft Fabric trial
-* Task 3: Redeem Azure Pass
+* **Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial**
+* **Task 2: Start the Microsoft Fabric trial**
+* **Task 3: Redeem Azure Pass**
 * Skip Task 4: Log Analytics Contributor role assignment
 * Skip Task 5: Create Storage Account
-* Skip Task 6: Create Fabric Workspace
-* Skip Task 7: Deploy the app via Azure Container Instance
-* Task 8: Get data with Eventstream
-
-* Skip Task 7: Create a Fabric workspace
-* Task 8: Deploy the app via Azure Container Instance
-* Task 9: Get data with Eventstream
-
-
-
-* Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
-* Task 2: Start the Microsoft Fabric trial
-* Task 3: Redeem Azure Pass
-* Skip Task 4: Log Analytics Contributor role assignment
-* Skip Task 5: Create Fabric Capacity and Workspace
-* Skip Task 6: Create Storage Account
-* Skip Task 7: Create a Fabric workspace
-* Task 8: Deploy the app via Azure Container Instance
-* Task 9: Get data with Eventstream
-
-
-
+* **Task 6: Create Fabric Workspace**
+* **Task 7: Deploy the app via Azure Container Instance**
+* **Task 8: Get data with Eventstream**
 
 ## Group Event Hub:
 tbd
+
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/0553ab0d-e287-4fe2-b455-304970539c54)
 
 
