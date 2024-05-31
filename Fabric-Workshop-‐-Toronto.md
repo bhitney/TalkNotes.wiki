@@ -11,11 +11,17 @@ Portals:
 
 Content Origin (for reference, outside of lab):
 * Original GitHub repo with Labs: [https://aka.ms/fabricrealtimelab](https://aka.ms/fabricrealtimelab)
-* Resources Zip File: [https://aka.ms/fabricrealtimelab-resources](https://aka.ms/fabricrealtimelab-resources)
+* Resources Zip File (notebooks): [https://aka.ms/fabricrealtimelab-resources](https://aka.ms/fabricrealtimelab-resources)
 
 Lab Access and Information:
-* Registering for labs: [https://cloudweeks.learnondemand.net/](https://cloudweeks.learnondemand.net/)
+* Registering for labs: [https://cloudweeks.learnondemand.net](https://cloudweeks.learnondemand.net/)
 * Key: ---
+
+Highlights from [Build](https://build.microsoft.com):
+* [Microsoft Fabric: What's new and what's next](https://build.microsoft.com/en-US/sessions/e2dadf62-d982-4467-9c5c-fd232d663783?source=sessions)
+* [Reimagine Real-Time Intelligence with Microsoft Fabric](https://build.microsoft.com/en-US/sessions/2b5c3675-36e7-4d70-bf4e-3d98c913a018?source=sessions)
+* [The mechanics of Real-Time Intelligence in Microsoft Fabric](https://build.microsoft.com/en-US/sessions/514d3926-7f9a-412b-a095-93d6e5df0bca?source=sessions)
+* [Integrating Azure AI and Microsoft Fabric for Next-Gen AI Solutions](https://build.microsoft.com/en-US/sessions/91971ab3-93e4-429d-b2d7-5b60b2729b72?source=sessions)
 
 ## Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/66234634-9125-47a7-ad88-334b8a88dd03)
