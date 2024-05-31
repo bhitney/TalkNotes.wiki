@@ -65,18 +65,22 @@ If you'd like to deploy the app yourself, follow these steps:
 * **Task 8: Get data with Eventstream**
 
 In **Task 6**, give the Workspace a unique name, such as "Workshop-initials" or similar:
+
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/c7ff141b-7efe-4d54-ac19-9be6317d82bd)
 
-In **Task 8**, be sure to name the Connection a unique name. In the Connection name textbox, enter a name similar to your workspace, such as *EventHub-Connection-{initials}* or similar.
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/b6726f39-c258-4db9-9647-9a6270b01b57)
+In **Task 8**, be sure to do the following:
+* Use the following Event Hub connection details:
 
-
-## Group Event Hub:
 Event Hub namespace: **ehns-toronto-fabricworkshop**
 Event Hub: **stockeventhub**
 SAS Name: **stockeventhub_sas**
 SAS Key: **coming soon**
 Consumer Group: Individually assigned, see handout
+
+* Delete the default Connection Name and provide a unique name in the textbox, such as *EventHub-Connection-{initials}* or similar:
+
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/b6726f39-c258-4db9-9647-9a6270b01b57)
+
 
 ### Exercise 2: KQL Database Configuration and Ingestion
 
