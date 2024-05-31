@@ -25,6 +25,7 @@ Highlights from [Build](https://build.microsoft.com):
 
 ## Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/66234634-9125-47a7-ad88-334b8a88dd03)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/bddcc7ef-6f08-43fb-873d-f8cce9bbc86b)
 
 ## Module Notes:
 
