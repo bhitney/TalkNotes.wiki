@@ -71,7 +71,11 @@ SAS Name: **stockeventhub_sas**
 SAS Key: **coming soon**
 Consumer Group: Individually assigned, see handout
 
-### Exercise 2: Create KQL Database
+### Exercise 2: KQL Database Configuration and Ingestion
+
+#### Task 1: Create KQL Database
+
+As part of the new Real-Time Intelligence features, all KQL databases are part of an EventHouse. Some screenshots may not have been updated.
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/0553ab0d-e287-4fe2-b455-304970539c54)
 
