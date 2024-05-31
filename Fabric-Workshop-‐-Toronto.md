@@ -63,10 +63,14 @@ If you'd like to deploy the app yourself, follow these steps:
 * **Task 8: Get data with Eventstream**
 
 ## Group Event Hub:
-tbd
+Event Hub namespace: **ehns-toronto-fabricworkshop**
+Event Hub: **stockeventhub**
+SAS Name: **stockeventhub_sas**
+SAS Key: **coming soon**
+Consumer Group: Individually assigned, see handout
+
+### Exercise 2: Create KQL Database
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/0553ab0d-e287-4fe2-b455-304970539c54)
 
-
-### Exercise 2: Create KQL Database
 
