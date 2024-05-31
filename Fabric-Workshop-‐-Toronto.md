@@ -24,10 +24,9 @@ Highlights from [Build](https://build.microsoft.com):
 * [Integrating Azure AI and Microsoft Fabric for Next-Gen AI Solutions](https://build.microsoft.com/en-US/sessions/91971ab3-93e4-429d-b2d7-5b60b2729b72?source=sessions)
 
 ## Agenda:
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/66234634-9125-47a7-ad88-334b8a88dd03)
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/bddcc7ef-6f08-43fb-873d-f8cce9bbc86b)
 
-## Module Notes:
+## Lab Notes:
 
 There are several changes in the labs that are covered in these notes below. 
 
@@ -64,6 +63,13 @@ If you'd like to deploy the app yourself, follow these steps:
   * When naming your workspace, you will likely need to make the name globally unique. Instead of "RealTimeWorkspace", add your initials, firstname, or change the name as you see fit. All items from the workshop today will go into this workspace.
 * **Task 7: Deploy the app via Azure Container Instance**
 * **Task 8: Get data with Eventstream**
+
+In **Task 6**, give the Workspace a unique name, such as "Workshop-initials" or similar:
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/c7ff141b-7efe-4d54-ac19-9be6317d82bd)
+
+In **Task 8**, be sure to name the Connection a unique name. In the Connection name textbox, enter a name similar to your workspace, such as *EventHub-Connection-{initials}* or similar.
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/b6726f39-c258-4db9-9647-9a6270b01b57)
+
 
 ## Group Event Hub:
 Event Hub namespace: **ehns-toronto-fabricworkshop**
