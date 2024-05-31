@@ -42,7 +42,7 @@ The data generator app we've built uses a container and Event Hub that is deploy
 
 If you are using the group Event Hub, you only need to do these Tasks in the module:
 
-* *Task 1:* Sign in to Power BI account and sign up for the free Microsoft Fabric trial
+* **Task 1:** Sign in to Power BI account and sign up for the free Microsoft Fabric trial
 * Task 2: Start the Microsoft Fabric trial
 * Skip Task 3: Redeem Azure Pass
 * Skip Task 4: Log Analytics Contributor role assignment
