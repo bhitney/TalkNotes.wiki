@@ -28,26 +28,45 @@ Highlights from [Build](https://build.microsoft.com):
 
 ## Module Notes:
 
-There are several changes in the labs that are covered in these notes below.
+There are several changes in the labs that are covered in these notes below. 
 
-## LAB: Ingesting Data using RTA
+## LAB 01: Ingesting Data using RTA
 
-After launching the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). The Azure promo code is used to activate an Azure trial environment. You may use the VM provided in the lab, and you may also log in using your own browser:
+After launching the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). The Azure promo code is used to activate an Azure trial environment. You may use the VM provided in the lab and/or log in using your own browser:
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/7fb3f4ff-9bee-4beb-9d08-502aa8ce9ece)
 
 ### Exercise 1: Environment Setup
 
-The data generator app we've built uses a container and Event Hub that is deployed in Azure. If you'd like to deploy this yourself, you can do so either using your own Azure subscription (~$1.70/day), or redeem an Azure Pass free trial using the promo code on the Resources tab. However, to help streamline the day, we've deployed the generator for the group, so you will not need Azure access if you'd like to use the group Event Hub. Connection details are included here and also distributed to each attendee.
+The data generator app we've built uses a container and Event Hub that is deployed in Azure. If you'd like to deploy this yourself, you can do so either using your own Azure subscription (~$1.70/day), or redeem an Azure Pass free trial using the promo code on the Resources tab. However, to help streamline the day, we've deployed the generator for the group, so you will not need Azure access if you'd like to use the group Event Hub. Connection details are included here -- each attendee is assigned a Consumer Group.
 
-If you are using the group Event Hub, you only need to do these Tasks in the module -- essentially skipping Task 3-8:
+If you are using the group Event Hub, you only need to do these Tasks in the module:
+
+* *Task 1:* Sign in to Power BI account and sign up for the free Microsoft Fabric trial
+* Task 2: Start the Microsoft Fabric trial
+* Skip Task 3: Redeem Azure Pass
+* Skip Task 4: Log Analytics Contributor role assignment
+* Skip Task 5: Create Storage Account
+* Task 6: Create Fabric Workspace
+* Skip Task 7: Deploy the app via Azure Container Instance
+* Task 8: Get data with Eventstream
+
+If you'd like to deploy the app yourself, follow these steps:
 
 * Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
 * Task 2: Start the Microsoft Fabric trial
-* [Skip 3-8]
+* Task 3: Redeem Azure Pass
+* Skip Task 4: Log Analytics Contributor role assignment
+* Skip Task 5: Create Storage Account
+* Skip Task 6: Create Fabric Workspace
+* Skip Task 7: Deploy the app via Azure Container Instance
+* Task 8: Get data with Eventstream
+
+* Skip Task 7: Create a Fabric workspace
+* Task 8: Deploy the app via Azure Container Instance
 * Task 9: Get data with Eventstream
 
-If you'd like to deploy the app yourself, follow these steps:
+
 
 * Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial
 * Task 2: Start the Microsoft Fabric trial
@@ -59,6 +78,13 @@ If you'd like to deploy the app yourself, follow these steps:
 * Task 8: Deploy the app via Azure Container Instance
 * Task 9: Get data with Eventstream
 
+
+
+
 ## Group Event Hub:
 tbd
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/0553ab0d-e287-4fe2-b455-304970539c54)
+
+
+### Exercise 2: Create KQL Database
+
