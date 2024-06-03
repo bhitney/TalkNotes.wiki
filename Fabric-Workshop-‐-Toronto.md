@@ -107,6 +107,12 @@ Please skip this lab for today's workshop. (Of course, you are free to work on t
 
 ## Lab 04: Building a Data Lakehouse
 
+When working with **Lakehouse 2: Build Aggregation Tables**, much of lab focuses on how you can use Data Wrangler to help shape and aggregate the data. Data Wrangler is a GUI tool that outputs Python code into a new notebook cell. If you'd like to save time, each of the 3 Data Wrangler steps has been completed and is commented out, and should look like the below image:
+
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/60655d53-d012-478e-9229-4e5abdf348ff)
+
+If you'd prefer to avoid going through the Data Wrangler steps or run into any challenges, you can use the code in the commented cell. Highlight all of the code in the cell (**CTRL-A**) and then uncomment all of the code (**CTRL-/*). 
+
 ***
 
 ## Lab 05: Getting Started with Building a ML Model in Fabric
