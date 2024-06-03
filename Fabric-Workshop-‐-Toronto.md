@@ -113,7 +113,7 @@ When working with the notebook **Lakehouse 2: Build Aggregation Tables**, many s
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/60655d53-d012-478e-9229-4e5abdf348ff)
 
-If you'd prefer to avoid going through the Data Wrangler steps or run into any challenges, you can use the code in the commented cell. Highlight all of the code in the cell (**CTRL-A**) and then uncomment all of the code (**CTRL-/*). This can be done for any or all of the Data Wrangler steps.
+If you'd prefer to avoid going through the Data Wrangler steps or run into any challenges, you can use the code in the commented cell. Highlight all of the code in the cell (**CTRL-A**) and then uncomment all of the code (**CTRL-/**). This can be done for any or all of the Data Wrangler steps.
 
 ***
 
