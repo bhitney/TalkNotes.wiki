@@ -23,12 +23,12 @@ Highlights from [Build](https://build.microsoft.com):
 * [The mechanics of Real-Time Intelligence in Microsoft Fabric](https://build.microsoft.com/en-US/sessions/514d3926-7f9a-412b-a095-93d6e5df0bca?source=sessions)
 * [Integrating Azure AI and Microsoft Fabric for Next-Gen AI Solutions](https://build.microsoft.com/en-US/sessions/91971ab3-93e4-429d-b2d7-5b60b2729b72?source=sessions)
 
-## Agenda:
+## Agenda
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/b2dc58b3-5666-4817-9b00-b949480bedf5)
 
 ***
 
-## Lab Notes:
+## Lab Notes
 
 There are several changes in the labs that are covered in these notes below. 
 
