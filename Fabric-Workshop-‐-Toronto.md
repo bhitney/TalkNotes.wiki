@@ -117,4 +117,17 @@ If you'd prefer to avoid going through the Data Wrangler steps or run into any c
 
 ## Lab 05: Getting Started with Building a ML Model in Fabric
 
+There are 3 notebooks used in this lab: 
+
+| Notebook | Purpose |
+| -------- | ------- |
+| DS 1 - Build Model | Builds an ML model using Prophet, examines data, and stores model in MLflow |
+| DS 2 - Predict Stock Prices | Consume MLflow from a notebook |
+| DS 3 - Forecast All | Build predictions for all stock symbols and store in a Delta table |
+
+DS 1 and DS 2 are largely examples/theory of how to work with data, evaluate the results, and store the model in MLflow. 
+
+If you'd like to save time and quickly move forward, focus on **DS 3 - Forecast All**. This is the main notebook that generates predictions and stores the results in the **stocks_prediction** table. This data can then be used in building Power BI reports. In practice, this notebook could be scheduled to run as often as needed to regenerate the results.
+
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/f40d2b5a-43b0-4f9f-91fc-49f223360d85)
 
