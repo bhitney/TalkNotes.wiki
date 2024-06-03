@@ -26,6 +26,8 @@ Highlights from [Build](https://build.microsoft.com):
 ## Agenda:
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/bddcc7ef-6f08-43fb-873d-f8cce9bbc86b)
 
+***
+
 ## Lab Notes:
 
 There are several changes in the labs that are covered in these notes below. 
@@ -71,15 +73,13 @@ In **Task 6**, give the Workspace a unique name, such as "Workshop-initials" or 
 In **Task 8**, be sure to do the following:
 * Use the following Event Hub connection details:
 
-|||
-|Event Hub namespace: | **ehns-toronto-fabricworkshop** |
-
-
-* Event Hub namespace: **ehns-toronto-fabricworkshop**
-* Event Hub: **stockeventhub**
-* SAS Name: **stockeventhub_sas**
-* SAS Key: **coming soon**
-* Consumer Group: Individually assigned, see handout
+| Setting | Value|
+| -------- | ------- |
+| Event Hub namespace| **ehns-toronto-fabricworkshop** |
+| Event Hub| **stockeventhub** |
+| SAS Name| **stockeventhub_sas** |
+| SAS Key| **coming soon** |
+| Consumer Group | Individually assigned, see handout |
 
 * Delete the default Connection Name and provide a unique name in the textbox, such as *EventHub-Connection-{initials}* or similar:
 
