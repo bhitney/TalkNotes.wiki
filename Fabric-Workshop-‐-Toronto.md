@@ -71,11 +71,11 @@ In **Task 6**, give the Workspace a unique name, such as "Workshop-initials" or 
 In **Task 8**, be sure to do the following:
 * Use the following Event Hub connection details:
 
-Event Hub namespace: **ehns-toronto-fabricworkshop**
-Event Hub: **stockeventhub**
-SAS Name: **stockeventhub_sas**
-SAS Key: **coming soon**
-Consumer Group: Individually assigned, see handout
+* Event Hub namespace: **ehns-toronto-fabricworkshop**
+* Event Hub: **stockeventhub**
+* SAS Name: **stockeventhub_sas**
+* SAS Key: **coming soon**
+* Consumer Group: Individually assigned, see handout
 
 * Delete the default Connection Name and provide a unique name in the textbox, such as *EventHub-Connection-{initials}* or similar:
 
