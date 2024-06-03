@@ -97,6 +97,8 @@ As part of the new Real-Time Intelligence features, all KQL databases are part o
 
 ## LAB 02: Using KQL and building reports
 
+No additional notes at this time.
+
 ***
 
 ## Lab 03: Building a DW using Pipelines
