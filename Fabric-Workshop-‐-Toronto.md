@@ -93,4 +93,22 @@ As part of the new Real-Time Intelligence features, all KQL databases are part o
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/6860198d-ef85-4f41-a933-cfe45e611977)
 
+***
+
+## LAB 02: Using KQL and building reports
+
+***
+
+## Lab 03: Building a DW using Pipelines
+
+Please skip this lab for today's workshop. (Of course, you are free to work on this if time permits or outside of the lab!)
+
+***
+
+## Lab 04: Building a Data Lakehouse
+
+***
+
+## Lab 05: Getting Started with Building a ML Model in Fabric
+
 
