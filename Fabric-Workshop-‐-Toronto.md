@@ -24,7 +24,7 @@ Highlights from [Build](https://build.microsoft.com):
 * [Integrating Azure AI and Microsoft Fabric for Next-Gen AI Solutions](https://build.microsoft.com/en-US/sessions/91971ab3-93e4-429d-b2d7-5b60b2729b72?source=sessions)
 
 ## Agenda:
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/bddcc7ef-6f08-43fb-873d-f8cce9bbc86b)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/b2dc58b3-5666-4817-9b00-b949480bedf5)
 
 ***
 
@@ -36,7 +36,7 @@ There are several changes in the labs that are covered in these notes below.
 
 After launching the lab, retrieve your username and password from the Resources tab and keep them handy (such as in a local notepad window). The Azure promo code is used to activate an Azure trial environment. You may use the VM provided in the lab and/or log in using your own browser:
 
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/7fb3f4ff-9bee-4beb-9d08-502aa8ce9ece)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/3021ecc2-208b-4ce6-8a5e-7bd6f7a8c2e5)
 
 ### Exercise 1: Environment Setup
 
@@ -68,7 +68,7 @@ If you'd like to deploy the app yourself, follow these steps:
 
 In **Task 6**, give the Workspace a unique name, such as "Workshop-initials" or similar:
 
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/c7ff141b-7efe-4d54-ac19-9be6317d82bd)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/467d5e14-36aa-4862-ab45-5ab3d5e214c6)
 
 In **Task 8**, be sure to do the following:
 * Use the following Event Hub connection details:
@@ -83,8 +83,7 @@ In **Task 8**, be sure to do the following:
 
 * Delete the default Connection Name and provide a unique name in the textbox, such as *EventHub-Connection-{initials}* or similar:
 
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/b6726f39-c258-4db9-9647-9a6270b01b57)
-
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/4e093598-c03b-4b1b-b07e-a3916c7542a1)
 
 ### Exercise 2: KQL Database Configuration and Ingestion
 
@@ -92,6 +91,6 @@ In **Task 8**, be sure to do the following:
 
 As part of the new Real-Time Intelligence features, all KQL databases are part of an EventHouse. Some screenshots may not have been updated.
 
-![image](https://github.com/bhitney/TalkNotes/assets/2793422/0553ab0d-e287-4fe2-b455-304970539c54)
+![image](https://github.com/bhitney/TalkNotes/assets/2793422/6860198d-ef85-4f41-a933-cfe45e611977)
 
 
