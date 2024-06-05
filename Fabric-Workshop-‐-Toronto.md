@@ -24,6 +24,9 @@ Highlights from [Build](https://build.microsoft.com):
 * [Integrating Azure AI and Microsoft Fabric for Next-Gen AI Solutions](https://build.microsoft.com/en-US/sessions/91971ab3-93e4-429d-b2d7-5b60b2729b72?source=sessions)
 
 ## Agenda
+
+Note: in today's workshop, we are skipping **Lab 03: Building a DW using Pipelines**. 
+
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/b2dc58b3-5666-4817-9b00-b949480bedf5)
 
 ***
@@ -127,9 +130,9 @@ There are 3 notebooks used in this lab:
 | DS 2 - Predict Stock Prices | Consume MLflow from a notebook |
 | DS 3 - Forecast All | Build predictions for all stock symbols and store in a Delta table |
 
-DS 1 and DS 2 are largely examples/theory of how to work with data, evaluate the results, and store the model in MLflow. 
+DS 1 and DS 2 are largely examples/theory of how to work with data, evaluate the results, and store the model in MLflow. DS 3 is the main notebook that generates predictions for all stocks and stores the results in the **stocks_prediction** table.
 
-If you'd like to save time and quickly move forward, focus on **DS 3 - Forecast All**. This is the main notebook that generates predictions and stores the results in the **stocks_prediction** table. This data can then be used in building Power BI reports. In practice, this notebook could be scheduled to run as often as needed to regenerate the results.
+To save time: if you're primarily interested in data analysis and setting up experiments and comparing runs in MLflow, focus on DS 1 and DS 2. If you're more interested in getting the predictions and building a semantic model and report, consider jumping right to DS 3 (which is **Exercise 3: Solution in practice** in the lab).
 
 ![image](https://github.com/bhitney/TalkNotes/assets/2793422/f40d2b5a-43b0-4f9f-91fc-49f223360d85)
 
