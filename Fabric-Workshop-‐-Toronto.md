@@ -17,6 +17,9 @@ Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net](https://cloudweeks.learnondemand.net/)
 * Key: 75ACD06FC7824114
 
+Partner Resources:
+* [Microsoft Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
+
 Highlights from [Build](https://build.microsoft.com):
 * [Microsoft Fabric: What's new and what's next](https://build.microsoft.com/en-US/sessions/e2dadf62-d982-4467-9c5c-fd232d663783?source=sessions)
 * [Reimagine Real-Time Intelligence with Microsoft Fabric](https://build.microsoft.com/en-US/sessions/2b5c3675-36e7-4d70-bf4e-3d98c913a018?source=sessions)
