@@ -15,7 +15,7 @@ Content Origin (for reference, outside of lab):
 
 Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net](https://cloudweeks.learnondemand.net/)
-* Key: ---
+* Key: 75ACD06FC7824114
 
 Highlights from [Build](https://build.microsoft.com):
 * [Microsoft Fabric: What's new and what's next](https://build.microsoft.com/en-US/sessions/e2dadf62-d982-4467-9c5c-fd232d663783?source=sessions)
@@ -81,7 +81,7 @@ In **Task 8**, be sure to do the following:
 | Event Hub namespace| **ehns-toronto-fabricworkshop** |
 | Event Hub| **stockeventhub** |
 | SAS Name| **stockeventhub_sas** |
-| SAS Key| **coming soon** |
+| SAS Key| **9TR249DduSgW0hgHucZEwNFVCQ+GOhK1H+AEhHxJpUE=** |
 | Consumer Group | Individually assigned, see handout |
 
 * Delete the default Connection Name and provide a unique name in the textbox, such as *EventHub-Connection-{initials}* or similar:
