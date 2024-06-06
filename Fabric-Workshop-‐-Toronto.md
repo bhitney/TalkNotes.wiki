@@ -57,7 +57,7 @@ If you are using the group Event Hub, you only need to do these Tasks in the mod
 * Skip Task 7: Deploy the app via Azure Container Instance
 * **Task 8: Get data with Eventstream**
 
-If you'd like to deploy the app yourself, follow these steps:
+If you'd like to deploy the stock generator app yourself, follow these steps:
 
 * **Task 1: Sign in to Power BI account and sign up for the free Microsoft Fabric trial**
 * **Task 2: Start the Microsoft Fabric trial**
