@@ -27,7 +27,7 @@ Partner Resources:
 * [Deliver a x-IAD - In a Day Workshop](https://aka.ms/XIADPartnerOpportunity)
 * [Azure Innovate](https://aka.ms/AzurePLofferings)
 * [Fabric Featured Partner](https://aka.ms/FabricFeaturedPartners)
-* [How to become a Microsoft Featured Partner)(https://aka.ms/HowToBecomeFFP)
+* [How to become a Microsoft Featured Partner](https://aka.ms/HowToBecomeFFP)
 
 Highlights from [Build](https://build.microsoft.com):
 * [Microsoft Fabric: What's new and what's next](https://build.microsoft.com/en-US/sessions/e2dadf62-d982-4467-9c5c-fd232d663783?source=sessions)
