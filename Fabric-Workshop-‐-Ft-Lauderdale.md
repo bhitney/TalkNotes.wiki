@@ -1,0 +1,34 @@
+Welcome to the Fabric Workshop wiki page. This page contains all of the links you will need for today's content, plus any changes/workarounds that may be needed. We hope you enjoy the day!
+
+## Links
+
+* This page: [https://aka.ms/fabric-ftl](https://aka.ms/fabric-ftl)
+* Eval Form for End of Day: [Fabric Event Eval](https://)
+
+Portals:
+* Azure Portal: [https://portal.azure.com](https://portal.azure.com)
+* Fabric Portal: [https://app.fabric.microsoft.com](https://app.fabric.microsoft.com)
+
+Content Origin (for reference, outside of lab):
+* Original GitHub repo with Labs: [https://aka.ms/fabricrealtimelab](https://aka.ms/fabricrealtimelab)
+* Resources Zip File (notebooks): [https://aka.ms/fabricrealtimelab-resources](https://aka.ms/fabricrealtimelab-resources)
+
+Lab Access and Information:
+* Registering for labs: [https://cloudweeks.learnondemand.net](https://cloudweeks.learnondemand.net/)
+* Key: [coming soon]
+
+Partner Resources:
+* [Microsoft Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
+* [Learn Fabric](https://aka.ms/learn-fabric)
+* [Fabric Bootcamp](https://aka.ms/azuredepthworkshops)
+* [Fabric Partner Resources](https://aka.ms/FabricPartnerResources)
+* [Industry Dream Demos](https://aka.ms/dreams)
+* [Analytics Campaign in a Box](https://aka.ms/AnalyticsCIAB)
+* [Deliver a x-IAD - In a Day Workshop](https://aka.ms/XIADPartnerOpportunity)
+* [Azure Innovate](https://aka.ms/AzurePLofferings)
+* [Fabric Featured Partner](https://aka.ms/FabricFeaturedPartners)
+* [How to become a Microsoft Featured Partner](https://aka.ms/HowToBecomeFFP)
+
+
+## Agenda
+
