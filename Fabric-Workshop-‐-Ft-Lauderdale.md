@@ -23,9 +23,7 @@ Partner Resources:
 * [Fabric Bootcamp](https://aka.ms/azuredepthworkshops)
 * [Fabric Partner Resources](https://aka.ms/FabricPartnerResources)
 * [Industry Dream Demos](https://aka.ms/dreams)
-* [Analytics Campaign in a Box](https://aka.ms/AnalyticsCIAB)
 * [Deliver a x-IAD - In a Day Workshop](https://aka.ms/XIADPartnerOpportunity)
-* [Azure Innovate](https://aka.ms/AzurePLofferings)
 * [Fabric Featured Partner](https://aka.ms/FabricFeaturedPartners)
 * [How to become a Microsoft Featured Partner](https://aka.ms/HowToBecomeFFP)
 
