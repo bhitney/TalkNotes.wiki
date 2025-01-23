@@ -31,6 +31,8 @@ Partner Resources:
 * [DP-600 - Fabric Analytics Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/)
 * [DP-700 - Fabric Data Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/?practice-assessment-type=certification)
 
+* [DP-700 Learn Together Series](https://learn.microsoft.com/en-us/shows/learn-live/microsoft-fabric-learn-together/)
+
 ## Agenda
 
 ![image](https://github.com/user-attachments/assets/87f4eefd-dab4-405d-86ed-80d6b4152e91)
