@@ -3,7 +3,7 @@ Welcome to the Fabric Workshop wiki page. This page contains all of the links yo
 ## Links
 
 * This page: [https://aka.ms/fabric-ftl](https://aka.ms/fabric-ftl)
-* Eval Form for End of Day: [Fabric Event Eval](https://)
+* Eval Form for End of Day: [Fabric Event Eval](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbR5UnTHndg5dHvqF4p45wkjZURTZTV1VRUFVEN1FHNU1CS1NZRkRSM0JLTy4u&origin=QRCode&qrcodeorigin=presentation&route=shorturl)
 
 Portals:
 * Azure Portal: [https://portal.azure.com](https://portal.azure.com)
@@ -29,6 +29,6 @@ Partner Resources:
 * [Fabric Featured Partner](https://aka.ms/FabricFeaturedPartners)
 * [How to become a Microsoft Featured Partner](https://aka.ms/HowToBecomeFFP)
 
-
 ## Agenda
 
+![image](https://github.com/user-attachments/assets/e3006219-450c-40bb-855d-68ff097f96ef)
