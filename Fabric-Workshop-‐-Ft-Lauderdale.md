@@ -27,6 +27,10 @@ Partner Resources:
 * [Fabric Featured Partner](https://aka.ms/FabricFeaturedPartners)
 * [How to become a Microsoft Featured Partner](https://aka.ms/HowToBecomeFFP)
 
+## Certifications
+* [DP-600 - Fabric Analytics Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/)
+* [DP-700 - Fabric Data Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/?practice-assessment-type=certification)
+
 ## Agenda
 
 ![image](https://github.com/user-attachments/assets/87f4eefd-dab4-405d-86ed-80d6b4152e91)
