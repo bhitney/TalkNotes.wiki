@@ -18,7 +18,7 @@ Lab Access and Information:
 * Key: [coming soon]
 
 Additional Content:
-* [Fabric Security Whitepaper] (https://learn.microsoft.com/en-us/fabric/security/white-paper-landing-page)
+* [Fabric Security Whitepaper](https://learn.microsoft.com/en-us/fabric/security/white-paper-landing-page)
 
 Partner Resources:
 * [Microsoft Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
