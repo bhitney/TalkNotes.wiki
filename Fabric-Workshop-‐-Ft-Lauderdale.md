@@ -37,6 +37,11 @@ Partner Resources:
 * [DP-700 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)
 * [DP-700 Learn Together Series - Starts Jan 28!](https://learn.microsoft.com/en-us/shows/learn-live/microsoft-fabric-learn-together/)
 
+## Decision Guides
+* [Copy activity, dataflow, Spark](https://learn.microsoft.com/en-us/fabric/get-started/decision-guide-pipeline-dataflow-spark)
+* [Choose a data store](https://learn.microsoft.com/en-us/fabric/get-started/decision-guide-data-store)
+* [Choose between Warehouse and Lakehouse](https://learn.microsoft.com/en-us/fabric/get-started/decision-guide-lakehouse-warehouse)
+
 ## Agenda
 
 ![image](https://github.com/user-attachments/assets/87f4eefd-dab4-405d-86ed-80d6b4152e91)
