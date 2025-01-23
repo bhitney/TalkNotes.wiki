@@ -31,4 +31,5 @@ Partner Resources:
 
 ## Agenda
 
-![image](https://github.com/user-attachments/assets/e3006219-450c-40bb-855d-68ff097f96ef)
+![image](https://github.com/user-attachments/assets/87f4eefd-dab4-405d-86ed-80d6b4152e91)
+
