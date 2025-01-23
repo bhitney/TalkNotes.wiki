@@ -17,6 +17,9 @@ Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net](https://cloudweeks.learnondemand.net/)
 * Key: [coming soon]
 
+Additional Content:
+* [Fabric Security Whitepaper] (https://learn.microsoft.com/en-us/fabric/security/white-paper-landing-page)
+
 Partner Resources:
 * [Microsoft Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
 * [Learn Fabric](https://aka.ms/learn-fabric)
@@ -29,7 +32,12 @@ Partner Resources:
 
 ## Certifications
 * [DP-600 - Fabric Analytics Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/)
+* [DP-600 Study Guide] (https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600)
+
+
 * [DP-700 - Fabric Data Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/?practice-assessment-type=certification)
+* [DP-700 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)
+
 
 * [DP-700 Learn Together Series](https://learn.microsoft.com/en-us/shows/learn-live/microsoft-fabric-learn-together/)
 
