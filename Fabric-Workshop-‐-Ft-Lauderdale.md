@@ -35,7 +35,7 @@ Partner Resources:
 * [DP-600 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600)
 * [DP-700 - Fabric Data Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/?practice-assessment-type=certification)
 * [DP-700 Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)
-* [DP-700 Learn Together Series](https://learn.microsoft.com/en-us/shows/learn-live/microsoft-fabric-learn-together/)
+* [DP-700 Learn Together Series - Starts Jan 28!](https://learn.microsoft.com/en-us/shows/learn-live/microsoft-fabric-learn-together/)
 
 ## Agenda
 
