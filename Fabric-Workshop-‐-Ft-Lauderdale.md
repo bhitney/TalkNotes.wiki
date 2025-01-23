@@ -15,7 +15,7 @@ Content Origin (for reference, outside of lab):
 
 Lab Access and Information:
 * Registering for labs: [https://cloudweeks.learnondemand.net](https://cloudweeks.learnondemand.net/)
-* Key: [coming soon]
+* Key: D7B1A7F653D94C3F
 
 Additional Content:
 * [Fabric Security Whitepaper](https://learn.microsoft.com/en-us/fabric/security/white-paper-landing-page)
