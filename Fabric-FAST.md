@@ -12,8 +12,8 @@ Wednesday, March 19, 2025 12-pm ET
 Registration:
 https://msit.events.teams.microsoft.com/event/40fa5609-11ed-4cf0-8f22-0845823e8918@72f988bf-86f1-41af-91ab-2d7cd011db47
 
-
 Links:
+
 
 
 ## Week 3: Implement a Data Warehouse in Microsoft Fabric
