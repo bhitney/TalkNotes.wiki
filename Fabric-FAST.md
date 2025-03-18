@@ -16,3 +16,15 @@ Wednesday, March 26, 2025; 12-1pm ET
 
 Registration: 
 https://msit.events.teams.microsoft.com/event/17e0605b-aeff-4582-95c9-a69ed08da52f@72f988bf-86f1-41af-91ab-2d7cd011db47
+
+## Week 4: Work with Semantic Models in Microsoft Fabric
+Wednesday, April 9, 2025; 12-1pm ET
+
+Registration:
+https://msit.events.teams.microsoft.com/event/290bd495-0f86-4ae2-83f4-fdf015cd9a73@72f988bf-86f1-41af-91ab-2d7cd011db47
+
+## Week 5: Administer and Govern Microsoft Fabric
+Wednesday, April 16, 2025; 12-1pm ET
+
+Registration
+https://msit.events.teams.microsoft.com/event/ff3fff0e-9984-481c-b4bd-eb2d590c8a26@72f988bf-86f1-41af-91ab-2d7cd011db47
