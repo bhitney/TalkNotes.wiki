@@ -1,4 +1,14 @@
-Week 1
+Week 1: Fabric Introduction and Go-to-market Resources
+Friday, March 14, 2025
 
-Week 2
-March 19, 2025
+Week 2: Getting Started 
+Wednesday, March 19, 2025
+
+Links:
+
+
+Week 3: Implement a Data Warehouse in Microsoft Fabric
+Wednesday, March 26, 2025; 12-1pm ET
+
+Registration: 
+https://msit.events.teams.microsoft.com/event/17e0605b-aeff-4582-95c9-a69ed08da52f@72f988bf-86f1-41af-91ab-2d7cd011db47
