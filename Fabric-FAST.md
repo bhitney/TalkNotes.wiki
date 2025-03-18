@@ -1,13 +1,17 @@
-Week 1: Fabric Introduction and Go-to-market Resources
+Welcome to the Fabric FAST Links & Resources Page. This wiki will be used to aggregate links/resources throughout the Fabric FAST program.
+
+Link to this page: https://aka.ms/FabricFAST
+
+## Week 1: Fabric Introduction and Go-to-market Resources
 Friday, March 14, 2025
 
-Week 2: Getting Started 
+## Week 2: Getting Started 
 Wednesday, March 19, 2025
 
 Links:
 
 
-Week 3: Implement a Data Warehouse in Microsoft Fabric
+## Week 3: Implement a Data Warehouse in Microsoft Fabric
 Wednesday, March 26, 2025; 12-1pm ET
 
 Registration: 
