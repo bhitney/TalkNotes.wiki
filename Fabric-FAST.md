@@ -6,6 +6,11 @@ Link to this page: https://aka.ms/FabricFAST
 Friday, March 14, 2025
 Target Audience: All 
 
+Links:
+* [Microsoft Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
+* [Fabric Partner Resources](https://aka.ms/FabricPartnerResources)
+* [Industry Dream Demos](https://aka.ms/dreams)
+
 ## Week 2: Getting Started with Microsoft Fabric
 Wednesday, March 19, 2025 12-pm ET
 
