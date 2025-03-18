@@ -9,30 +9,26 @@ Target Audience: All
 ## Week 2: Getting Started with Microsoft Fabric
 Wednesday, March 19, 2025 12-pm ET
 
-Registration:
-https://msit.events.teams.microsoft.com/event/40fa5609-11ed-4cf0-8f22-0845823e8918@72f988bf-86f1-41af-91ab-2d7cd011db47
+* [Register for Week 2](https://msit.events.teams.microsoft.com/event/40fa5609-11ed-4cf0-8f22-0845823e8918@72f988bf-86f1-41af-91ab-2d7cd011db47)
 
 Links:
-
-
+* Azure Portal: [https://portal.azure.com](https://portal.azure.com)
+* Fabric Portal: [https://app.fabric.microsoft.com](https://app.fabric.microsoft.com)
 
 ## Week 3: Implement a Data Warehouse in Microsoft Fabric
 Wednesday, March 26, 2025 12-1pm ET
 Target Audience: Technical Level 200
 
-Registration: 
-https://msit.events.teams.microsoft.com/event/17e0605b-aeff-4582-95c9-a69ed08da52f@72f988bf-86f1-41af-91ab-2d7cd011db47
+* [Register for Week 3](https://msit.events.teams.microsoft.com/event/17e0605b-aeff-4582-95c9-a69ed08da52f@72f988bf-86f1-41af-91ab-2d7cd011db47)
 
 ## Week 4: Work with Semantic Models in Microsoft Fabric
 Wednesday, April 9, 2025 12-1pm ET
 Target Audience: Technical Level 200
 
-Registration:
-https://msit.events.teams.microsoft.com/event/290bd495-0f86-4ae2-83f4-fdf015cd9a73@72f988bf-86f1-41af-91ab-2d7cd011db47
+* [Register for Week 4](https://msit.events.teams.microsoft.com/event/290bd495-0f86-4ae2-83f4-fdf015cd9a73@72f988bf-86f1-41af-91ab-2d7cd011db47)
 
 ## Week 5: Administer and Govern Microsoft Fabric
 Wednesday, April 16, 2025 12-1pm ET
 Target Audience: Technical Level 100-200
 
-Registration
-https://msit.events.teams.microsoft.com/event/ff3fff0e-9984-481c-b4bd-eb2d590c8a26@72f988bf-86f1-41af-91ab-2d7cd011db47
+* [Register for Week 5](https://msit.events.teams.microsoft.com/event/ff3fff0e-9984-481c-b4bd-eb2d590c8a26@72f988bf-86f1-41af-91ab-2d7cd011db47)
