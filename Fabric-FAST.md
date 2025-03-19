@@ -2,7 +2,7 @@ Welcome to the Fabric FAST Links & Resources Page. This wiki will be used to agg
 
 Link to this page: https://aka.ms/FabricFAST
 
-## Series Links
+## Overall Series Links
 
 * [Fabric FAST Program Sign-up Form](https://forms.office.com/r/CTL2m4wjAM)
 * [Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
@@ -10,9 +10,7 @@ Link to this page: https://aka.ms/FabricFAST
 * [Additional Partner Resources](https://aka.ms/FabricPartnerResources)
 * [Virtual Workshops](https://aka.ms/PartnerProjectReady)
 * [At-your-own-pace Fabric Exercises](https://microsoftlearning.github.io/mslearn-fabric/)
-
-
-
+* [In-a-Day Workshops](https://aka.ms/XIADPartnerOpportunity)
 
 ## Week 1: Fabric Introduction and Go-to-market Resources
 Friday, March 14, 2025
@@ -23,6 +21,8 @@ Links:
 * [Fabric Partner Resources](https://aka.ms/FabricPartnerResources)
 * [Industry Dream Demos](https://aka.ms/dreams)
 * [Campaign in a Box](https://aka.ms/DataAICiaB)
+* [Fabric Featured Partners](https://aka.ms/HowToBecomeFFP)
+* [Azure Innovate Program](https://aka.ms/AzurePLOfferings)
 
 ## Week 2: Getting Started with Microsoft Fabric
 Wednesday, March 19, 2025 12-pm ET
