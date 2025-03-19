@@ -12,6 +12,8 @@ Link to this page: https://aka.ms/FabricFAST
 * [At-your-own-pace Fabric Exercises](https://microsoftlearning.github.io/mslearn-fabric/)
 * [In-a-Day Workshops](https://aka.ms/XIADPartnerOpportunity)
 
+* [Fabric DP-600 Certification](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate)
+
 ## Week 1: Fabric Introduction and Go-to-market Resources
 Friday, March 14, 2025
 Target Audience: All 
