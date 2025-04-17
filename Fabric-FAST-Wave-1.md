@@ -16,7 +16,7 @@ Schedule and Content may differ slightly between waves, so be sure to refer to t
 | May 7, 2025 | Pitch Perfect | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
 | May 14, 2025 | Activation Framework Best Practices | [Link](https://msit.events.teams.microsoft.com/event/0225cd08-358e-469e-9870-22d603ce0805@72f988bf-86f1-41af-91ab-2d7cd011db47)|
 | May 21, 2025 | 1:1 Cosell Office Hours | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
-| More Coming soon | | |
+| More Coming Soon | | |
 
 ## Overall Series Links
 
