@@ -5,6 +5,17 @@ There are several "waves" to the Fabric FAST program. Currently, we are in Waves
 
 ## Wave 1
 
+Fabric FAST Wave 1 content page is [here](https://github.com/bhitney/TalkNotes/wiki/Fabric-FAST-Wave-1)
+
+### Schedule
+
+|Date|Title|Register|
+|---|---|---|
+| March 14, 2025 | Fabric Introduction and Go-to-market Resources |
+| March 19, 2025 | Fabric Introduction and Go-to-market Resources | [Link](https://msit.events.teams.microsoft.com/event/40fa5609-11ed-4cf0-8f22-0845823e8918@72f988bf-86f1-41af-91ab-2d7cd011db47)
+| March 26, 2025 | Implement a Data Warehouse in Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/17e0605b-aeff-4582-95c9-a69ed08da52f@72f988bf-86f1-41af-91ab-2d7cd011db47)
+| April 9, 2025 | Work with Semantic Models in Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/290bd495-0f86-4ae2-83f4-fdf015cd9a73@72f988bf-86f1-41af-91ab-2d7cd011db47)
+| April 16, 2025 | Administer and Govern Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/ff3fff0e-9984-481c-b4bd-eb2d590c8a26@72f988bf-86f1-41af-91ab-2d7cd011db47)
 
 
 ## Overall Series Links
