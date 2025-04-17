@@ -1,5 +1,6 @@
+Welcome to the Fabric FAST Wave 2 Links & Resources Page. This wiki will be used to aggregate links/resources throughout the Fabric FAST program.
 
-
+Schedule and Content may differ slightly between waves, so be sure to refer to the schedule if you're looking for content for your wave.
 
 ### Schedule
 
@@ -14,10 +15,8 @@
 | May 29, 2025 | Hands-On | Register via E-mail follow up |
 | More Coming soon | | |
 
-
-
 ## Week 1: Fabric Introduction and Go-to-market Resources
-Friday, March 14, 2025
+Thursday, April 17, 2025
 Target Audience: All 
 
 Links:
