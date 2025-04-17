@@ -1,6 +1,8 @@
 Welcome to the Fabric FAST Links & Resources Page. This wiki will be used to aggregate links/resources throughout the Fabric FAST program.
-
 Link to this page: https://aka.ms/FabricFAST
+
+There are several "waves" to the Fabric FAST program. 
+
 
 ## Overall Series Links
 
