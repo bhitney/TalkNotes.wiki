@@ -13,3 +13,17 @@
 | May 22, 2025 | 1:1 Office Hours | [Register via Office Forms](https://forms.office.com/r/TQvns4yd85) |
 | May 29, 2025 | Hands-On | Register via E-mail follow up |
 | More Coming soon | | |
+
+
+
+## Week 1: Fabric Introduction and Go-to-market Resources
+Friday, March 14, 2025
+Target Audience: All 
+
+Links:
+* [Microsoft Fabric Partner Community](https://aka.ms/JoinFabricPartnerCommunity)
+* [Fabric Partner Resources](https://aka.ms/FabricPartnerResources)
+* [Industry Dream Demos](https://aka.ms/dreams)
+* [Campaign in a Box](https://aka.ms/DataAICiaB)
+* [Fabric Featured Partners](https://aka.ms/HowToBecomeFFP)
+* [Azure Innovate Program](https://aka.ms/AzurePLOfferings)
