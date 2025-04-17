@@ -1,7 +1,10 @@
 Welcome to the Fabric FAST Links & Resources Page. This wiki will be used to aggregate links/resources throughout the Fabric FAST program.
 Link to this page: https://aka.ms/FabricFAST
 
-There are several "waves" to the Fabric FAST program. 
+There are several "waves" to the Fabric FAST program. Currently, we are in Waves 1 and 2, with Wave 3 starting soon.
+
+## Wave 1
+
 
 
 ## Overall Series Links
