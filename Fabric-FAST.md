@@ -36,7 +36,7 @@ Fabric FAST Wave 1 content page is [here](https://github.com/bhitney/TalkNotes/w
 | May 7, 2025 | Pitch Perfect | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
 | May 14, 2025 | Activation Framework Best Practices | [Link](https://msit.events.teams.microsoft.com/event/0225cd08-358e-469e-9870-22d603ce0805@72f988bf-86f1-41af-91ab-2d7cd011db47)|
 | May 21, 2025 | 1:1 Cosell Office Hours | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
-| More Coming soon | | |
+| More Coming Soon | | |
 
 ## Wave 2
 
@@ -53,5 +53,5 @@ Fabric FAST Wave 2 content page is [here](https://github.com/bhitney/TalkNotes/w
 | May 15, 2025 | Administer and Govern Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/e13d52a8-6f47-4276-b492-2f90e733ef71@72f988bf-86f1-41af-91ab-2d7cd011db47) |
 | May 22, 2025 | 1:1 Office Hours | [Register via Office Forms](https://forms.office.com/r/TQvns4yd85) |
 | May 29, 2025 | Hands-On | Register via E-mail follow up |
-| More Coming soon | | |
+| More Coming Soon | | |
 
