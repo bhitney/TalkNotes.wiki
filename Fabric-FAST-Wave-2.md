@@ -13,7 +13,7 @@ Schedule and Content may differ slightly between waves, so be sure to refer to t
 | May 15, 2025 | Administer and Govern Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/e13d52a8-6f47-4276-b492-2f90e733ef71@72f988bf-86f1-41af-91ab-2d7cd011db47) |
 | May 22, 2025 | 1:1 Office Hours | [Register via Office Forms](https://forms.office.com/r/TQvns4yd85) |
 | May 29, 2025 | Hands-On | Register via E-mail follow up |
-| More Coming soon | | |
+| More Coming Soon | | |
 
 ## Week 1: Fabric Introduction and Go-to-market Resources
 Thursday, April 17, 2025
