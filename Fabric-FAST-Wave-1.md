@@ -11,11 +11,11 @@ Schedule and Content may differ slightly between waves, so be sure to refer to t
 | March 26, 2025 | Implement a Data Warehouse in Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/17e0605b-aeff-4582-95c9-a69ed08da52f@72f988bf-86f1-41af-91ab-2d7cd011db47) |
 | April 9, 2025 | Work with Semantic Models in Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/290bd495-0f86-4ae2-83f4-fdf015cd9a73@72f988bf-86f1-41af-91ab-2d7cd011db47) |
 | April 16, 2025 | Administer and Govern Microsoft Fabric | [Link](https://msit.events.teams.microsoft.com/event/ff3fff0e-9984-481c-b4bd-eb2d590c8a26@72f988bf-86f1-41af-91ab-2d7cd011db47) |
-| April 23, 2025 | 1:1 Office Hours | [Register via Office Forms](https://forms.office.com/r/TQvns4yd85) |
+| April 23, 2025 | 1:1 Office Hours | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
 | April 30, 2025 | Hands-On | Register via E-mail follow up |
-| May 7, 2025 | Pitch Perfect | [Register via Office Forms](https://forms.office.com/r/TQvns4yd85) |
+| May 7, 2025 | Pitch Perfect | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
 | May 14, 2025 | Activation Framework Best Practices | [Link](https://msit.events.teams.microsoft.com/event/0225cd08-358e-469e-9870-22d603ce0805@72f988bf-86f1-41af-91ab-2d7cd011db47)|
-| May 21, 2025 | 1:1 Cosell Office Hours | [Register via Office Forms](https://forms.office.com/r/TQvns4yd85) |
+| May 21, 2025 | 1:1 Cosell Office Hours | [Register via Office Forms](https://forms.office.com/r/CTL2m4wjAM) |
 | More Coming soon | | |
 
 ## Overall Series Links
