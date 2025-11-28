@@ -10,4 +10,6 @@ Key: Coming Soon
 ## Misc links/notes
 
 Lakehouse vs Warehouse: https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-lakehouse-warehouse
+Fabric Adoption Roadmap: https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap
+
 
