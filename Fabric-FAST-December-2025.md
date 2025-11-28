@@ -7,3 +7,7 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 Lab: https://cloudweeks.learnondemand.net/Class/719693 
 Key: Coming Soon
 
+## Misc links/notes
+
+Lakehouse vs Warehouse: https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-lakehouse-warehouse
+
