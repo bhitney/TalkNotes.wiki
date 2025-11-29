@@ -11,6 +11,7 @@ Key: Coming Soon
 
 Lakehouse vs Warehouse: https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-lakehouse-warehouse
 Fabric Adoption Roadmap: https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap
+
 Fabric Capacity Estimator: https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator
-
-
+Fabric Capacity Events: https://learn.microsoft.com/en-us/fabric/real-time-hub/explore-fabric-capacity-overview-events
+Fabric Capacity Blog Post: https://blog.fabric.microsoft.com/en-US/blog/fabric-capacity-events-in-real-time-hub-preview
