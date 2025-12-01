@@ -22,3 +22,7 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 * SQL in Fabric Limitations: https://learn.microsoft.com/en-us/fabric/database/sql/limitations
 * Understanding Direct Lake: https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview
 
+* Limitations of Fabric Data Warehouse: https://learn.microsoft.com/en-us/fabric/data-warehouse/limitations
+* Warehouse T-SQL Surface Area: https://learn.microsoft.com/en-us/fabric/data-warehouse/tsql-surface-area
+
+
