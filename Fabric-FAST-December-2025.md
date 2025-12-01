@@ -4,8 +4,8 @@
 This wiki page contains notes and links for the Toronto Fabric FAST sessions. We'll use this page to paste links and other assets as it can be updated in real-time and (hopefully) make copying links and other information easier.
 
 ## Lab Setup
-Lab: https://cloudweeks.learnondemand.net/Class/719693 
-Key: Coming Soon
+* Lab: https://cloudweeks.learnondemand.net/Class/719693 
+* Key: Coming Soon
 
 ## Misc links/notes
 
