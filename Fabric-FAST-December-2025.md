@@ -19,3 +19,5 @@ Key: Coming Soon
 * Fabric Capacity Blog Post: https://blog.fabric.microsoft.com/en-US/blog/fabric-capacity-events-in-real-time-hub-preview
 
 * SQL in Fabric Limitations: https://learn.microsoft.com/en-us/fabric/database/sql/limitations
+* Understanding Direct Lake: https://learn.microsoft.com/en-us/fabric/fundamentals/direct-lake-overview
+
