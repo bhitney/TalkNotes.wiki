@@ -13,6 +13,7 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 
 * Lakehouse vs Warehouse: https://learn.microsoft.com/en-us/fabric/fundamentals/decision-guide-lakehouse-warehouse
 * Fabric Adoption Roadmap: https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap
+* Fabric CoE: https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-center-of-excellence
 
 * Fabric Capacity Estimator: https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator
 * Fabric Capacity Events: https://learn.microsoft.com/en-us/fabric/real-time-hub/explore-fabric-capacity-overview-events
