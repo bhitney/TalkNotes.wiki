@@ -19,6 +19,7 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 * Fabric CoE: https://learn.microsoft.com/en-us/power-bi/guidance/fabric-adoption-roadmap-center-of-excellence
 
 * Fabric Capacity Estimator: https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator
+* Fabric Capacity App: https://learn.microsoft.com/en-us/fabric/enterprise/metrics-app
 * Fabric Capacity Events: https://learn.microsoft.com/en-us/fabric/real-time-hub/explore-fabric-capacity-overview-events
 * Fabric Capacity Blog Post: https://blog.fabric.microsoft.com/en-US/blog/fabric-capacity-events-in-real-time-hub-preview
 
