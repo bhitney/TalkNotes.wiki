@@ -5,7 +5,7 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 
 ## Lab Setup
 * Lab: https://cloudweeks.learnondemand.net/Class/719693 
-* Key: Coming Soon
+* Key: 00F0454E7A2A45E0
 
 ## Misc links/notes
 
@@ -25,4 +25,5 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 * Limitations of Fabric Data Warehouse: https://learn.microsoft.com/en-us/fabric/data-warehouse/limitations
 * Warehouse T-SQL Surface Area: https://learn.microsoft.com/en-us/fabric/data-warehouse/tsql-surface-area
 
+* Fabric IQ: https://blog.fabric.microsoft.com/en-US/blog/from-data-platform-to-intelligence-platform-introducing-microsoft-fabric-iq/
 
