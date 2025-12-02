@@ -7,6 +7,9 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 * Lab: https://cloudweeks.learnondemand.net/Class/719693 
 * Key: 00F0454E7A2A45E0
 
+# Optional Real-time HOL 
+* Bike rentals HOL https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
+
 ## Misc links/notes
 
 ### Migration and Modernization
