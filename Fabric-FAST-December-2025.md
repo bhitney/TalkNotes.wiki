@@ -32,3 +32,4 @@ This wiki page contains notes and links for the Toronto Fabric FAST sessions. We
 * Fabric IQ: https://blog.fabric.microsoft.com/en-US/blog/from-data-platform-to-intelligence-platform-introducing-microsoft-fabric-iq/
 
 * Python SDK Open Mirroring Example: https://github.com/microsoft/fabric-toolbox/tree/main/tools/OpenMirroringPythonSDK
+* Open Mirroring: https://learn.microsoft.com/en-us/fabric/mirroring/open-mirroring
