@@ -1,6 +1,13 @@
 # Fabric, AI, & Copilot Presentation
 
+## Links
 
+### PowerPoint:
+* 
+
+### Data Agent Example:
+* [Data Agends end-to-end example](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-end-to-end-tutorial)
 
 ### Accelerator:
-* [https://microsoft.github.io/agentic-applications-for-unified-data-foundation-solution-accelerator/deployment-guide/](https://microsoft.github.io/agentic-applications-for-unified-data-foundation-solution-accelerator/deployment-guide/)
+* [Repo](https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator)
+* [Deployment Guide](https://microsoft.github.io/agentic-applications-for-unified-data-foundation-solution-accelerator/deployment-guide/)
