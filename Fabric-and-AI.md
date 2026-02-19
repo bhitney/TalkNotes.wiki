@@ -1,6 +1,7 @@
 # Fabric, AI, & Copilot Presentation
 
 ## Links
+[OpenText - Fabric + AI + Copilot - Final.pdf](https://github.com/user-attachments/files/25404550/OpenText.-.Fabric.%2B.AI.%2B.Copilot.-.Final.pdf)
 
 ### PowerPoint:
 * 
