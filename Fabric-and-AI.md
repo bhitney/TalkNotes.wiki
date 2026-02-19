@@ -1,10 +1,10 @@
 # Fabric, AI, & Copilot Presentation
 
 ## Links
-[OpenText - Fabric + AI + Copilot - Final.pdf](https://github.com/user-attachments/files/25404550/OpenText.-.Fabric.%2B.AI.%2B.Copilot.-.Final.pdf)
 
-### PowerPoint:
-* 
+### Presentation:
+* [OpenText - Fabric + AI + Copilot - Final.pdf](https://github.com/user-attachments/files/25404550/OpenText.-.Fabric.%2B.AI.%2B.Copilot.-.Final.pdf)
+
 
 ### Data Agent Example:
 * [Data Agends end-to-end example](https://learn.microsoft.com/en-us/fabric/data-science/data-agent-end-to-end-tutorial)
