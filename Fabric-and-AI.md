@@ -11,3 +11,6 @@
 ### Accelerator:
 * [Repo](https://github.com/microsoft/agentic-applications-for-unified-data-foundation-solution-accelerator)
 * [Deployment Guide](https://microsoft.github.io/agentic-applications-for-unified-data-foundation-solution-accelerator/deployment-guide/)
+
+### Various Links:
+* [Copilot pricing/consumption](https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-consumption)
