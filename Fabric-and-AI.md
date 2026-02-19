@@ -14,3 +14,4 @@
 
 ### Various Links:
 * [Copilot pricing/consumption](https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-consumption)
+* [RTI Bike Example](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/event-streams/transform-sample-data-and-route-to-kql)
