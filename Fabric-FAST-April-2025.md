@@ -1,5 +1,3 @@
-# Fabric FAST Toronto, December 2025
-
 ## Introduction
 This wiki page contains notes and links for the Atlanta Fabric FAST sessions. We'll use this page to paste links and other assets as it can be updated in real-time and (hopefully) make copying links and other information easier.
 
