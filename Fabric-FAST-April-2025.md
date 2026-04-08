@@ -33,13 +33,13 @@ This wiki page contains notes and links for the Atlanta Fabric FAST sessions. We
 * Python SDK Open Mirroring Example: https://github.com/microsoft/fabric-toolbox/tree/main/tools/OpenMirroringPythonSDK
 * Open Mirroring: https://learn.microsoft.com/en-us/fabric/mirroring/open-mirroring
 
-Migration Demo Documentation:
-*[migrationdocs.zip](https://github.com/user-attachments/files/26575625/migrationdocs.zip)
+### Migration Demo Documentation:
+* [migrationdocs.zip](https://github.com/user-attachments/files/26575625/migrationdocs.zip)
 
-*[data-migration-strategy.md](https://github.com/user-attachments/files/26575633/data-migration-strategy.md)
-*[fabric-cost-analysis.md](https://github.com/user-attachments/files/26575634/fabric-cost-analysis.md)
-*[integration-strategy.md](https://github.com/user-attachments/files/26575635/integration-strategy.md)
-*[project-plan.md](https://github.com/user-attachments/files/26575636/project-plan.md)
-*[analytics-strategy.md](https://github.com/user-attachments/files/26575637/analytics-strategy.md)
-*[architecture-proposal.md](https://github.com/user-attachments/files/26575638/architecture-proposal.md)
+* [data-migration-strategy.md](https://github.com/user-attachments/files/26575633/data-migration-strategy.md)
+* [fabric-cost-analysis.md](https://github.com/user-attachments/files/26575634/fabric-cost-analysis.md)
+* [integration-strategy.md](https://github.com/user-attachments/files/26575635/integration-strategy.md)
+* [project-plan.md](https://github.com/user-attachments/files/26575636/project-plan.md)
+* [analytics-strategy.md](https://github.com/user-attachments/files/26575637/analytics-strategy.md)
+* [architecture-proposal.md](https://github.com/user-attachments/files/26575638/architecture-proposal.md)
 
