@@ -3,7 +3,7 @@ This wiki page contains notes and links for the Atlanta Fabric FAST sessions. We
 
 ## Lab Setup
 * Lab: https://cloudweeks.learnondemand.net/Class/741623
-* Key: coming soon
+* Key: 35E4DDFF534570AF
 
 # Optional Real-time HOL 
 * Bike rentals HOL https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
