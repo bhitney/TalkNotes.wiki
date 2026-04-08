@@ -34,7 +34,7 @@ This wiki page contains notes and links for the Atlanta Fabric FAST sessions. We
 * Open Mirroring: https://learn.microsoft.com/en-us/fabric/mirroring/open-mirroring
 
 ### Migration Demo Documentation:
-* [migrationdocs.zip](https://github.com/user-attachments/files/26575625/migrationdocs.zip)
+* [All documents in zip file - migrationdocs.zip](https://github.com/user-attachments/files/26575625/migrationdocs.zip)
 
 * [data-migration-strategy.md](https://github.com/user-attachments/files/26575633/data-migration-strategy.md)
 * [fabric-cost-analysis.md](https://github.com/user-attachments/files/26575634/fabric-cost-analysis.md)
