@@ -9,6 +9,7 @@ This wiki page contains notes and links for the Atlanta Fabric FAST sessions. We
 * Bike rentals HOL https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
 
 Simple prompt in Github Copilot:
+
 `I would like to deploy this tutorial here: https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction`
 
 `I have a Fabric workspace called "FastAtl" I'd like to deploy into. Can you read the lab and deploy all of the fabric resources like the eventstream, KQL, etc.?`
