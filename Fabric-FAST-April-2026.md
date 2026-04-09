@@ -12,7 +12,7 @@ Simple prompt in Github Copilot:
 
 `I would like to deploy this tutorial here: https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
 
-I have a Fabric workspace called "FastAtl2" I'd like to deploy into. Can you read the lab and deploy all of the fabric resources like the eventstream, KQL, etc.?  Please be sure latitude and longitude are stored as long data types and not dynamic.`
+I have a Fabric workspace called "FastAtl" I'd like to deploy into. Can you read the lab and deploy all of the fabric resources like the eventstream, KQL, etc.?`
 
 ## Misc links/notes
 * FabCon 2026 Updates: https://www.psistla.com/articles/fabcon-atlanta-2026-announcements
