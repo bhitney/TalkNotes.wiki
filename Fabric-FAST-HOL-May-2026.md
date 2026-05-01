@@ -1,5 +1,5 @@
 ## This page:
-* [https://aka.ms/FabricFastAtl](https://aka.ms/FabricFastMay2026)
+* [https://aka.ms/FabricFastMay2026](https://aka.ms/FabricFastMay2026)
 
 ## Introduction
 This wiki page contains notes and links for the May 2026 Fabric FAST sessions. We'll use this page to paste links and other assets as it can be updated in real-time and (hopefully) make copying links and other information easier.
