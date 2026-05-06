@@ -6,7 +6,7 @@ This wiki page contains notes and links for the May 2026 Fabric FAST sessions. W
 
 ## Lab Setup
 * Lab: https://cloudweeks.learnondemand.net/Class/741943
-* Key: TBD/coming soon
+* Key: 26374359D4E35A3D
 
 * We're focusing on the very last lab on Data Agents.
 
