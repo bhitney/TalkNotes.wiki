@@ -9,10 +9,7 @@ This wiki page contains notes and links for the May 2026 Fabric FAST sessions. W
 * Key: 26374359D4E35A3D
 
 * We're focusing on the very last lab on Data Agents. This is "Use Case 10" which is the last use case in the 4th Lab:
-
-<img width="1020" height="957" alt="image" src="https://github.com/user-attachments/assets/8bcaf9ef-8b7a-4fc7-9706-02940511fbbd" />
-
-
+<img width="336" height="315" alt="image" src="https://github.com/user-attachments/assets/7ea03da1-4f9b-463c-bf9f-57132a87f82b" />
 
 # Optional Real-time HOL 
 * Bike rentals HOL https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
