@@ -11,6 +11,10 @@ This wiki page contains notes and links for the May 2026 Fabric FAST sessions. W
 * We're focusing on the very last lab on Data Agents. This is "Use Case 10" which is the last use case in the 4th Lab:
 <img width="336" height="315" alt="image" src="https://github.com/user-attachments/assets/7ea03da1-4f9b-463c-bf9f-57132a87f82b" />
 
+The last Use Case in the lab:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/525c9a71-89ad-467b-bb41-67758cb72dbc" />
+
 ### Lab notes/errata
 * When chatting with the data agent and selecting tables, the tables selected immediately take effect on what the data agent can use as a data source. The lab steps walk through progressively adding different tables, and then asking new questions. Feel free to experiment to understand how the tables, and resulting queries, change based on the tables selected:
 
