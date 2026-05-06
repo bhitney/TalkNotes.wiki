@@ -21,7 +21,7 @@ The last Use Case in the lab:
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/72a19462-cc3b-4365-bbd4-f4a0a86cb0e3" />
 
 * Throughout the lab, many screenshots are shown after the step. For example, on Step 11, the screenshot does not show where to "Add Queries" -- try scrolling down a little to see the image:
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/000ab80b-6444-41be-9780-f00134676f09" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/000ab80b-6444-41be-9780-f00134676f09" />
 
 
 # Optional Real-time HOL 
