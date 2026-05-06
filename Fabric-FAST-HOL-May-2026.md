@@ -11,12 +11,19 @@ This wiki page contains notes and links for the May 2026 Fabric FAST sessions. W
 * We're focusing on the very last lab on Data Agents. This is "Use Case 10" which is the last use case in the 4th Lab:
 <img width="336" height="315" alt="image" src="https://github.com/user-attachments/assets/7ea03da1-4f9b-463c-bf9f-57132a87f82b" />
 
+### Lab notes/errata
+* When chatting with the data agent and selecting tables, the tables selected immediately take effect on what the data agent can use as a data source. The lab steps walk through progressively adding different tables, and then asking new questions. Feel free to experiment to understand how the tables, and resulting queries, change based on the tables selected:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/72a19462-cc3b-4365-bbd4-f4a0a86cb0e3" />
+
+* Throughout the lab, many screenshots are shown after the step. For example, in
+
 # Optional Real-time HOL 
 * Bike rentals HOL https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
 
 Simple prompt in Github Copilot:
 
-`I would like to deploy this tutorial here: https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction
+`I would like to deploy this tutorial here: https://learn.microsoft.com/en-us/fabric/real-time-intelligence/tutorial-introduction'
 
 I have a Fabric workspace called "FastAtl" I'd like to deploy into. Can you read the lab and deploy all of the fabric resources like the eventstream, KQL, etc.?`
 
